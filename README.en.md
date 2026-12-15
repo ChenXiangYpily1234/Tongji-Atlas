@@ -1,14 +1,6 @@
 # Tongji Atlas · Siping Campus in 3D
 
-[简体中文](README.md) | **English**
-
-Explore Tongji University’s Siping Campus in an editable Blender scene. The model includes the main gate, library, North and South Teaching Buildings, Southwest Dormitory No. 1, Grand Auditorium, Sanhaowu Pond, campus roads and vegetation. Some architectural details were estimated from photographs and public records.
-
-> The statue model is currently withheld due to risk management considerations. The campus scene opens independently without it.
-
-## Campus in Motion
-
-[Download and open the model](#download-and-open-the-model)　·　Select a scene to view it at full size
+[简体中文](README.md) | **English**　·　[Download and open the model](#download-and-open-the-model)
 
 <table>
   <tr>
@@ -62,6 +54,10 @@ Explore Tongji University’s Siping Campus in an editable Blender scene. The mo
     </td>
   </tr>
 </table>
+
+Explore Tongji University’s Siping Campus in an editable Blender scene. The model includes the main gate, library, North and South Teaching Buildings, Southwest Dormitory No. 1, Grand Auditorium, Sanhaowu Pond, campus roads and vegetation. Some architectural details were estimated from photographs and public records.
+
+> The statue model is currently withheld due to risk management considerations. The campus scene opens independently without it.
 
 ## Download and open the model
 
