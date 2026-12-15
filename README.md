@@ -9,21 +9,25 @@
   <tr>
     <td width="50%" align="center">
       <a href="assets/campus/01-gate-opening.gif"><img src="assets/campus/01-gate-opening.webp" width="100%" alt="正门晴光"></a><br>
-      <sub>01</sub>　<strong>正门晴光</strong>
+      <sub>01</sub>　<strong>正门晴光</strong><br>
+      <sub><a href="https://raw.githubusercontent.com/ChenXiangYpily1234/Tongji-Atlas/main/assets/audio/01.mp3">♫ 试听配乐</a></sub>
     </td>
     <td width="50%" align="center">
-      <a href="https://raw.githubusercontent.com/ChenXiangYpily1234/Tongji-Atlas/0b50b67615dbc2a2d3a94e152602b7513d61ffc3/assets/campus/06-southwest-courtyard.gif"><img src="assets/campus/06-southwest-courtyard.webp" width="100%" alt="西南一楼庭院"></a><br>
-      <sub>06</sub>　<strong>西南一楼庭院</strong>
+      <a href="https://raw.githubusercontent.com/ChenXiangYpily1234/Tongji-Atlas/0b50b67615dbc2a2d3a94e152602b7513d61ffc3/assets/campus/06-southwest-courtyard.gif"><img src="assets/campus/02-southwest-courtyard.webp" width="100%" alt="西南一楼庭院"></a><br>
+      <sub>02</sub>　<strong>西南一楼庭院</strong><br>
+      <sub><a href="https://raw.githubusercontent.com/ChenXiangYpily1234/Tongji-Atlas/main/assets/audio/02.mp3">♫ 试听配乐</a></sub>
     </td>
   </tr>
   <tr>
     <td width="50%" align="center">
       <a href="https://raw.githubusercontent.com/ChenXiangYpily1234/Tongji-Atlas/0b50b67615dbc2a2d3a94e152602b7513d61ffc3/assets/campus/03-cherry-rain.gif"><img src="assets/campus/03-cherry-rain.webp" width="100%" alt="爱校路樱花雨"></a><br>
-      <sub>03</sub>　<strong>爱校路樱花雨</strong>
+      <sub>03</sub>　<strong>爱校路樱花雨</strong><br>
+      <sub><a href="https://raw.githubusercontent.com/ChenXiangYpily1234/Tongji-Atlas/main/assets/audio/03.mp3">♫ 试听配乐</a></sub>
     </td>
     <td width="50%" align="center">
-      <a href="https://raw.githubusercontent.com/ChenXiangYpily1234/Tongji-Atlas/0b50b67615dbc2a2d3a94e152602b7513d61ffc3/assets/campus/08-sunlit-blossoms.gif"><img src="assets/campus/08-sunlit-blossoms.webp" width="100%" alt="花枝透日"></a><br>
-      <sub>08</sub>　<strong>花枝透日</strong>
+      <a href="https://raw.githubusercontent.com/ChenXiangYpily1234/Tongji-Atlas/0b50b67615dbc2a2d3a94e152602b7513d61ffc3/assets/campus/08-sunlit-blossoms.gif"><img src="assets/campus/04-sunlit-blossoms.webp" width="100%" alt="花枝透日"></a><br>
+      <sub>04</sub>　<strong>花枝透日</strong><br>
+      <sub><a href="https://raw.githubusercontent.com/ChenXiangYpily1234/Tongji-Atlas/main/assets/audio/04.mp3">♫ 试听配乐</a></sub>
     </td>
   </tr>
   <tr>
@@ -31,22 +35,26 @@
   </tr>
   <tr>
     <td width="50%" align="center">
-      <a href="https://raw.githubusercontent.com/ChenXiangYpily1234/Tongji-Atlas/0b50b67615dbc2a2d3a94e152602b7513d61ffc3/assets/campus/02-paper-plane.gif"><img src="assets/campus/02-paper-plane.webp" width="100%" alt="草坪上的纸飞机"></a><br>
-      <sub>02</sub>　<strong>草坪上的纸飞机</strong>
+      <a href="https://raw.githubusercontent.com/ChenXiangYpily1234/Tongji-Atlas/0b50b67615dbc2a2d3a94e152602b7513d61ffc3/assets/campus/02-paper-plane.gif"><img src="assets/campus/05-paper-plane.webp" width="100%" alt="草坪上的纸飞机"></a><br>
+      <sub>05</sub>　<strong>草坪上的纸飞机</strong><br>
+      <sub><a href="https://raw.githubusercontent.com/ChenXiangYpily1234/Tongji-Atlas/main/assets/audio/05.mp3">♫ 试听配乐</a></sub>
     </td>
     <td width="50%" align="center">
-      <a href="https://raw.githubusercontent.com/ChenXiangYpily1234/Tongji-Atlas/0b50b67615dbc2a2d3a94e152602b7513d61ffc3/assets/campus/05-glass-facade.gif"><img src="assets/campus/05-glass-facade.webp" width="100%" alt="衷和楼玻璃映云"></a><br>
-      <sub>05</sub>　<strong>衷和楼玻璃映云</strong>
+      <a href="https://raw.githubusercontent.com/ChenXiangYpily1234/Tongji-Atlas/0b50b67615dbc2a2d3a94e152602b7513d61ffc3/assets/campus/05-glass-facade.gif"><img src="assets/campus/06-glass-facade.webp" width="100%" alt="衷和楼玻璃映云"></a><br>
+      <sub>06</sub>　<strong>衷和楼玻璃映云</strong><br>
+      <sub><a href="https://raw.githubusercontent.com/ChenXiangYpily1234/Tongji-Atlas/main/assets/audio/06.mp3">♫ 试听配乐</a></sub>
     </td>
   </tr>
   <tr>
     <td width="50%" align="center">
-      <a href="https://raw.githubusercontent.com/ChenXiangYpily1234/Tongji-Atlas/0b50b67615dbc2a2d3a94e152602b7513d61ffc3/assets/campus/04-leaping-koi.gif"><img src="assets/campus/04-leaping-koi.webp" width="100%" alt="三好坞双鲤跃水"></a><br>
-      <sub>04</sub>　<strong>三好坞双鲤跃水</strong>
+      <a href="https://raw.githubusercontent.com/ChenXiangYpily1234/Tongji-Atlas/0b50b67615dbc2a2d3a94e152602b7513d61ffc3/assets/campus/04-leaping-koi.gif"><img src="assets/campus/07-leaping-koi.webp" width="100%" alt="三好坞双鲤跃水"></a><br>
+      <sub>07</sub>　<strong>三好坞双鲤跃水</strong><br>
+      <sub><a href="https://raw.githubusercontent.com/ChenXiangYpily1234/Tongji-Atlas/main/assets/audio/07.mp3">♫ 试听配乐</a></sub>
     </td>
     <td width="50%" align="center">
-      <a href="https://raw.githubusercontent.com/ChenXiangYpily1234/Tongji-Atlas/0b50b67615dbc2a2d3a94e152602b7513d61ffc3/assets/campus/07-pond-pavilion.gif"><img src="assets/campus/07-pond-pavilion.webp" width="100%" alt="三好坞亭台水光"></a><br>
-      <sub>07</sub>　<strong>三好坞亭台水光</strong>
+      <a href="https://raw.githubusercontent.com/ChenXiangYpily1234/Tongji-Atlas/0b50b67615dbc2a2d3a94e152602b7513d61ffc3/assets/campus/07-pond-pavilion.gif"><img src="assets/campus/08-pond-pavilion.webp" width="100%" alt="三好坞亭台水光"></a><br>
+      <sub>08</sub>　<strong>三好坞亭台水光</strong><br>
+      <sub><a href="https://raw.githubusercontent.com/ChenXiangYpily1234/Tongji-Atlas/main/assets/audio/08.mp3">♫ 试听配乐</a></sub>
     </td>
   </tr>
   <tr>
@@ -54,12 +62,14 @@
   </tr>
   <tr>
     <td width="50%" align="center">
-      <a href="https://raw.githubusercontent.com/ChenXiangYpily1234/Tongji-Atlas/0b50b67615dbc2a2d3a94e152602b7513d61ffc3/assets/campus/09-sunset.gif"><img src="assets/campus/09-sunset.webp" width="100%" alt="衷和楼夕照"></a><br>
-      <sub>09</sub>　<strong>衷和楼夕照</strong>
+      <a href="assets/campus/09-wild-geese.gif"><img src="assets/campus/09-wild-geese.webp" width="100%" alt="衷和楼落日归雁"></a><br>
+      <sub>09</sub>　<strong>衷和楼落日归雁</strong><br>
+      <sub><a href="https://raw.githubusercontent.com/ChenXiangYpily1234/Tongji-Atlas/main/assets/audio/09.mp3">♫ 试听配乐</a></sub>
     </td>
     <td width="50%" align="center">
-      <a href="assets/campus/11-ginkgo-maple-rain.gif"><img src="assets/campus/11-ginkgo-maple-rain.webp" width="100%" alt="银杏红枫雨"></a><br>
-      <sub>11</sub>　<strong>银杏红枫雨</strong>
+      <a href="assets/campus/10-ginkgo-maple-rain.gif"><img src="assets/campus/10-ginkgo-maple-rain.webp" width="100%" alt="银杏红枫雨"></a><br>
+      <sub>10</sub>　<strong>银杏红枫雨</strong><br>
+      <sub><a href="https://raw.githubusercontent.com/ChenXiangYpily1234/Tongji-Atlas/main/assets/audio/10.mp3">♫ 试听配乐</a></sub>
     </td>
   </tr>
   <tr>
@@ -67,12 +77,14 @@
   </tr>
   <tr>
     <td width="50%" align="center">
-      <a href="assets/campus/10-snowfall.gif"><img src="assets/campus/10-snowfall.webp" width="100%" alt="三好坞飞雪"></a><br>
-      <sub>10</sub>　<strong>三好坞飞雪</strong>
+      <a href="assets/campus/11-ice-fountain.gif"><img src="assets/campus/11-ice-fountain.webp" width="100%" alt="三好坞冰雕飞雪"></a><br>
+      <sub>11</sub>　<strong>三好坞冰雕飞雪</strong><br>
+      <sub><a href="https://raw.githubusercontent.com/ChenXiangYpily1234/Tongji-Atlas/main/assets/audio/11.mp3">♫ 试听配乐</a></sub>
     </td>
     <td width="50%" align="center">
       <a href="assets/campus/12-gate-snow-night.gif"><img src="assets/campus/12-gate-snow-night.webp" width="100%" alt="正门灯下夜雪"></a><br>
-      <sub>12</sub>　<strong>正门灯下夜雪</strong>
+      <sub>12</sub>　<strong>正门灯下夜雪</strong><br>
+      <sub><a href="https://raw.githubusercontent.com/ChenXiangYpily1234/Tongji-Atlas/main/assets/audio/12.mp3">♫ 试听配乐</a></sub>
     </td>
   </tr>
 </table>
