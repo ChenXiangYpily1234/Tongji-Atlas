@@ -31,3 +31,15 @@ If extraction fails, compare the SHA-256 checksum of your download with the valu
 ```
 
 Campus roads and building footprints are based on data from [© OpenStreetMap contributors](https://www.openstreetmap.org/copyright). Architectural references include [Tongji University’s campus architecture gallery](https://photo.tongji.edu.cn/zt/jzkyd.htm).
+
+## Making the campus
+
+I built the campus with GPT6.3Astra and Blender, following guidance from Blender Skill on GitHub. Blocking out the campus was straightforward. Most of the work went into checking each building against photos. For Southwest Dormitory No. 1, for example, I had to check where the entrances sat at the north and south ends and how the wall looked between them. Counting floors and checking rear windows and rooflines took photos from several angles.
+
+## Making your own statue
+
+I also modeled the statue of Chairman Mao. For risk management reasons, a ready-to-use copy is currently unavailable. Here’s one way to make your own.
+
+1. **Prepare six views.** Use Banana with the same reference photos to generate front, back, left, right, top and bottom views. Keep the pose and proportions consistent. Check the arm angle, coat hem and pedestal width across views.
+2. **Generate a base mesh.** Select the views supported by [Hunyuan3D-2mv](https://github.com/Tencent-Hunyuan/Hunyuan3D-2), the open-source multi-view model. Match each image to its camera direction and generate the mesh.
+3. **Refine the mesh in Blender.** Import the mesh and compare its silhouette in orthographic view with the six images and original photos. Adjust the figure’s scale relative to the pedestal before refining the fingers, fabric folds and details on the back.
