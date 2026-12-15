@@ -6,6 +6,63 @@ Explore Tongji University’s Siping Campus in an editable Blender scene. The mo
 
 > The statue model is currently withheld due to risk management considerations. The campus scene opens independently without it.
 
+## Campus in Motion
+
+[Download and open the model](#download-and-open-the-model)　·　Select a scene to view it at full size
+
+<table>
+  <tr>
+    <td width="50%" align="center">
+      <a href="assets/campus/01-main-gate.gif"><img src="assets/campus/01-main-gate.gif" width="100%" alt="Morning Light at the Main Gate"></a><br>
+      <sub>01</sub>　<strong>Morning Light at the Main Gate</strong>
+    </td>
+    <td width="50%" align="center">
+      <a href="assets/campus/02-paper-plane.gif"><img src="assets/campus/02-paper-plane.gif" width="100%" alt="Paper Plane over the Lawn"></a><br>
+      <sub>02</sub>　<strong>Paper Plane over the Lawn</strong>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center">
+      <a href="assets/campus/03-cherry-rain.gif"><img src="assets/campus/03-cherry-rain.gif" width="100%" alt="Petal Shower on Aixiao Road"></a><br>
+      <sub>03</sub>　<strong>Petal Shower on Aixiao Road</strong>
+    </td>
+    <td width="50%" align="center">
+      <a href="assets/campus/04-leaping-koi.gif"><img src="assets/campus/04-leaping-koi.gif" width="100%" alt="Leaping Koi at Sanhaowu Pond"></a><br>
+      <sub>04</sub>　<strong>Leaping Koi at Sanhaowu Pond</strong>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center">
+      <a href="assets/campus/05-glass-facade.gif"><img src="assets/campus/05-glass-facade.gif" width="100%" alt="Clouds Reflected in Zhonghe Tower"></a><br>
+      <sub>05</sub>　<strong>Clouds Reflected in Zhonghe Tower</strong>
+    </td>
+    <td width="50%" align="center">
+      <a href="assets/campus/06-southwest-courtyard.gif"><img src="assets/campus/06-southwest-courtyard.gif" width="100%" alt="Southwest Dormitory No. 1"></a><br>
+      <sub>06</sub>　<strong>Southwest Dormitory No. 1</strong>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center">
+      <a href="assets/campus/07-pond-pavilion.gif"><img src="assets/campus/07-pond-pavilion.gif" width="100%" alt="Ripples by the Pavilion"></a><br>
+      <sub>07</sub>　<strong>Ripples by the Pavilion</strong>
+    </td>
+    <td width="50%" align="center">
+      <a href="assets/campus/08-sunlit-blossoms.gif"><img src="assets/campus/08-sunlit-blossoms.gif" width="100%" alt="Sunlight through the Blossoms"></a><br>
+      <sub>08</sub>　<strong>Sunlight through the Blossoms</strong>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center">
+      <a href="assets/campus/09-sunset.gif"><img src="assets/campus/09-sunset.gif" width="100%" alt="Sunset over Zhonghe Tower"></a><br>
+      <sub>09</sub>　<strong>Sunset over Zhonghe Tower</strong>
+    </td>
+    <td width="50%" align="center">
+      <a href="assets/campus/10-snowfall.gif"><img src="assets/campus/10-snowfall.gif" width="100%" alt="Snowfall at Sanhaowu Pond"></a><br>
+      <sub>10</sub>　<strong>Snowfall at Sanhaowu Pond</strong>
+    </td>
+  </tr>
+</table>
+
 ## Download and open the model
 
 [Download Tongji-Siping-Campus.7z](https://github.com/ChenXiangYpily1234/Tongji-Atlas/releases/download/v1.0.0/Tongji-Siping-Campus.7z) (214.46 MiB). No password is required. The extracted file is about 1.42 GiB. Allow at least 2 GiB of free disk space.

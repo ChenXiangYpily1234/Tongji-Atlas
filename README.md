@@ -8,6 +8,63 @@
 
 > **雕像模型涉及风控，暂不提供。** 校园模型可独立打开，无需雕像文件。
 
+## 校园掠影
+
+[下载模型与解压说明](#解压与打开)　·　点击动图可查看原图
+
+<table>
+  <tr>
+    <td width="50%" align="center">
+      <a href="assets/campus/01-main-gate.gif"><img src="assets/campus/01-main-gate.gif" width="100%" alt="正门晴光"></a><br>
+      <sub>01</sub>　<strong>正门晴光</strong>
+    </td>
+    <td width="50%" align="center">
+      <a href="assets/campus/02-paper-plane.gif"><img src="assets/campus/02-paper-plane.gif" width="100%" alt="草坪上的纸飞机"></a><br>
+      <sub>02</sub>　<strong>草坪上的纸飞机</strong>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center">
+      <a href="assets/campus/03-cherry-rain.gif"><img src="assets/campus/03-cherry-rain.gif" width="100%" alt="爱校路樱花雨"></a><br>
+      <sub>03</sub>　<strong>爱校路樱花雨</strong>
+    </td>
+    <td width="50%" align="center">
+      <a href="assets/campus/04-leaping-koi.gif"><img src="assets/campus/04-leaping-koi.gif" width="100%" alt="三好坞双鲤跃水"></a><br>
+      <sub>04</sub>　<strong>三好坞双鲤跃水</strong>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center">
+      <a href="assets/campus/05-glass-facade.gif"><img src="assets/campus/05-glass-facade.gif" width="100%" alt="衷和楼玻璃映云"></a><br>
+      <sub>05</sub>　<strong>衷和楼玻璃映云</strong>
+    </td>
+    <td width="50%" align="center">
+      <a href="assets/campus/06-southwest-courtyard.gif"><img src="assets/campus/06-southwest-courtyard.gif" width="100%" alt="西南一楼庭院"></a><br>
+      <sub>06</sub>　<strong>西南一楼庭院</strong>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center">
+      <a href="assets/campus/07-pond-pavilion.gif"><img src="assets/campus/07-pond-pavilion.gif" width="100%" alt="三好坞亭台水光"></a><br>
+      <sub>07</sub>　<strong>三好坞亭台水光</strong>
+    </td>
+    <td width="50%" align="center">
+      <a href="assets/campus/08-sunlit-blossoms.gif"><img src="assets/campus/08-sunlit-blossoms.gif" width="100%" alt="花枝透日"></a><br>
+      <sub>08</sub>　<strong>花枝透日</strong>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center">
+      <a href="assets/campus/09-sunset.gif"><img src="assets/campus/09-sunset.gif" width="100%" alt="衷和楼夕照"></a><br>
+      <sub>09</sub>　<strong>衷和楼夕照</strong>
+    </td>
+    <td width="50%" align="center">
+      <a href="assets/campus/10-snowfall.gif"><img src="assets/campus/10-snowfall.gif" width="100%" alt="三好坞飞雪"></a><br>
+      <sub>10</sub>　<strong>三好坞飞雪</strong>
+    </td>
+  </tr>
+</table>
+
 ## 解压与打开
 
 [下载 Tongji-Siping-Campus.7z](https://github.com/ChenXiangYpily1234/Tongji-Atlas/releases/download/v1.0.0/Tongji-Siping-Campus.7z)（214.46 MiB）。校园压缩包无需密码，解压后约 1.42 GiB，建议预留至少 2 GiB 可用空间。
