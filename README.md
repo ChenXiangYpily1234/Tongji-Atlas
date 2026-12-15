@@ -5,7 +5,7 @@
 <table>
   <tr>
     <td width="50%" align="center">
-      <a href="https://raw.githubusercontent.com/ChenXiangYpily1234/Tongji-Atlas/0b50b67615dbc2a2d3a94e152602b7513d61ffc3/assets/campus/01-main-gate.gif"><img src="assets/campus/01-main-gate.webp" width="100%" alt="正门晴光"></a><br>
+      <a href="assets/campus/01-gate-opening.gif"><img src="assets/campus/01-gate-opening.webp" width="100%" alt="正门晴光"></a><br>
       <sub>01</sub>　<strong>正门晴光</strong>
     </td>
     <td width="50%" align="center">
