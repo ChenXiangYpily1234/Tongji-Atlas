@@ -49,7 +49,7 @@
       <sub>09</sub>　<strong>衷和楼夕照</strong>
     </td>
     <td width="50%" align="center">
-      <a href="assets/campus/10-snowfall.gif"><img src="assets/campus/10-snowfall.gif" width="100%" alt="三好坞飞雪"></a><br>
+      <a href="assets/campus/10-snowfall.gif"><img src="assets/campus/10-snowfall.webp" width="100%" alt="三好坞飞雪"></a><br>
       <sub>10</sub>　<strong>三好坞飞雪</strong>
     </td>
   </tr>

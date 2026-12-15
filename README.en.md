@@ -49,7 +49,7 @@
       <sub>09</sub>　<strong>Sunset over Zhonghe Tower</strong>
     </td>
     <td width="50%" align="center">
-      <a href="assets/campus/10-snowfall.gif"><img src="assets/campus/10-snowfall.gif" width="100%" alt="Snowfall at Sanhaowu Pond"></a><br>
+      <a href="assets/campus/10-snowfall.gif"><img src="assets/campus/10-snowfall.webp" width="100%" alt="Snowfall at Sanhaowu Pond"></a><br>
       <sub>10</sub>　<strong>Snowfall at Sanhaowu Pond</strong>
     </td>
   </tr>
