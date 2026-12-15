@@ -50,8 +50,7 @@
     </td>
   </tr>
   <tr>
-    <th colspan="1" align="center">Autumn · Sunset</th>
-    <th colspan="1" align="center">Winter · Snowfall</th>
+    <th colspan="2" align="center">Autumn · Sunset and Rain</th>
   </tr>
   <tr>
     <td width="50%" align="center">
@@ -59,8 +58,21 @@
       <sub>09</sub>　<strong>Sunset over Zhonghe Tower</strong>
     </td>
     <td width="50%" align="center">
+      <a href="assets/campus/11-ginkgo-maple-rain.gif"><img src="assets/campus/11-ginkgo-maple-rain.webp" width="100%" alt="Ginkgo and Maple in the Rain"></a><br>
+      <sub>11</sub>　<strong>Ginkgo and Maple in the Rain</strong>
+    </td>
+  </tr>
+  <tr>
+    <th colspan="2" align="center">Winter · Snow and Lamplight</th>
+  </tr>
+  <tr>
+    <td width="50%" align="center">
       <a href="assets/campus/10-snowfall.gif"><img src="assets/campus/10-snowfall.webp" width="100%" alt="Snowfall at Sanhaowu Pond"></a><br>
       <sub>10</sub>　<strong>Snowfall at Sanhaowu Pond</strong>
+    </td>
+    <td width="50%" align="center">
+      <a href="assets/campus/12-gate-snow-night.gif"><img src="assets/campus/12-gate-snow-night.webp" width="100%" alt="Snowfall under the Gate Lights"></a><br>
+      <sub>12</sub>　<strong>Snowfall under the Gate Lights</strong>
     </td>
   </tr>
 </table>

@@ -50,8 +50,7 @@
     </td>
   </tr>
   <tr>
-    <th colspan="1" align="center">秋 · 落日</th>
-    <th colspan="1" align="center">冬 · 飞雪</th>
+    <th colspan="2" align="center">秋 · 落日与枫雨</th>
   </tr>
   <tr>
     <td width="50%" align="center">
@@ -59,8 +58,21 @@
       <sub>09</sub>　<strong>衷和楼夕照</strong>
     </td>
     <td width="50%" align="center">
+      <a href="assets/campus/11-ginkgo-maple-rain.gif"><img src="assets/campus/11-ginkgo-maple-rain.webp" width="100%" alt="银杏红枫雨"></a><br>
+      <sub>11</sub>　<strong>银杏红枫雨</strong>
+    </td>
+  </tr>
+  <tr>
+    <th colspan="2" align="center">冬 · 亭雪与灯火</th>
+  </tr>
+  <tr>
+    <td width="50%" align="center">
       <a href="assets/campus/10-snowfall.gif"><img src="assets/campus/10-snowfall.webp" width="100%" alt="三好坞飞雪"></a><br>
       <sub>10</sub>　<strong>三好坞飞雪</strong>
+    </td>
+    <td width="50%" align="center">
+      <a href="assets/campus/12-gate-snow-night.gif"><img src="assets/campus/12-gate-snow-night.webp" width="100%" alt="正门灯下夜雪"></a><br>
+      <sub>12</sub>　<strong>正门灯下夜雪</strong>
     </td>
   </tr>
 </table>
