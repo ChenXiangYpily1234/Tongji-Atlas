@@ -32,9 +32,11 @@ If extraction fails, compare the SHA-256 checksum of your download with the valu
 
 Campus roads and building footprints are based on data from [© OpenStreetMap contributors](https://www.openstreetmap.org/copyright). Architectural references include [Tongji University’s campus architecture gallery](https://photo.tongji.edu.cn/zt/jzkyd.htm).
 
-## Making the campus
+## Modeling workflow and architectural review
 
-I built the campus with GPT6.3Astra and Blender, following guidance from Blender Skill on GitHub. Blocking out the campus was straightforward. Most of the work went into checking each building against photos. For Southwest Dormitory No. 1, for example, I had to check where the entrances sat at the north and south ends and how the wall looked between them. Counting floors and checking rear windows and rooflines took photos from several angles.
+The campus was modeled in Blender with assistance from GPT6.3Astra and guidance from Blender Skill on GitHub. The first stage used campus roads and building footprints to establish the site layout and the massing of each building. The second stage compared each building with aerial imagery and ground-level photographs from multiple angles to check floor counts, entrance locations, rear window placement and roof profiles.
+
+Southwest Dormitory No. 1, for example, has one entrance at each end of the building, north and south, with no doorway in the intervening wall. Where the available images were inconclusive, details were estimated from visible façade proportions and the spacing of adjacent architectural elements.
 
 ## Making your own statue
 
