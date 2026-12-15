@@ -5,47 +5,47 @@
 <table>
   <tr>
     <td width="50%" align="center">
-      <a href="assets/campus/01-main-gate.gif"><img src="assets/campus/01-main-gate.gif" width="100%" alt="正门晴光"></a><br>
+      <a href="https://raw.githubusercontent.com/ChenXiangYpily1234/Tongji-Atlas/0b50b67615dbc2a2d3a94e152602b7513d61ffc3/assets/campus/01-main-gate.gif"><img src="assets/campus/01-main-gate.webp" width="100%" alt="正门晴光"></a><br>
       <sub>01</sub>　<strong>正门晴光</strong>
     </td>
     <td width="50%" align="center">
-      <a href="assets/campus/02-paper-plane.gif"><img src="assets/campus/02-paper-plane.gif" width="100%" alt="草坪上的纸飞机"></a><br>
+      <a href="https://raw.githubusercontent.com/ChenXiangYpily1234/Tongji-Atlas/0b50b67615dbc2a2d3a94e152602b7513d61ffc3/assets/campus/02-paper-plane.gif"><img src="assets/campus/02-paper-plane.webp" width="100%" alt="草坪上的纸飞机"></a><br>
       <sub>02</sub>　<strong>草坪上的纸飞机</strong>
     </td>
   </tr>
   <tr>
     <td width="50%" align="center">
-      <a href="assets/campus/03-cherry-rain.gif"><img src="assets/campus/03-cherry-rain.gif" width="100%" alt="爱校路樱花雨"></a><br>
+      <a href="https://raw.githubusercontent.com/ChenXiangYpily1234/Tongji-Atlas/0b50b67615dbc2a2d3a94e152602b7513d61ffc3/assets/campus/03-cherry-rain.gif"><img src="assets/campus/03-cherry-rain.webp" width="100%" alt="爱校路樱花雨"></a><br>
       <sub>03</sub>　<strong>爱校路樱花雨</strong>
     </td>
     <td width="50%" align="center">
-      <a href="assets/campus/04-leaping-koi.gif"><img src="assets/campus/04-leaping-koi.gif" width="100%" alt="三好坞双鲤跃水"></a><br>
+      <a href="https://raw.githubusercontent.com/ChenXiangYpily1234/Tongji-Atlas/0b50b67615dbc2a2d3a94e152602b7513d61ffc3/assets/campus/04-leaping-koi.gif"><img src="assets/campus/04-leaping-koi.webp" width="100%" alt="三好坞双鲤跃水"></a><br>
       <sub>04</sub>　<strong>三好坞双鲤跃水</strong>
     </td>
   </tr>
   <tr>
     <td width="50%" align="center">
-      <a href="assets/campus/05-glass-facade.gif"><img src="assets/campus/05-glass-facade.gif" width="100%" alt="衷和楼玻璃映云"></a><br>
+      <a href="https://raw.githubusercontent.com/ChenXiangYpily1234/Tongji-Atlas/0b50b67615dbc2a2d3a94e152602b7513d61ffc3/assets/campus/05-glass-facade.gif"><img src="assets/campus/05-glass-facade.webp" width="100%" alt="衷和楼玻璃映云"></a><br>
       <sub>05</sub>　<strong>衷和楼玻璃映云</strong>
     </td>
     <td width="50%" align="center">
-      <a href="assets/campus/06-southwest-courtyard.gif"><img src="assets/campus/06-southwest-courtyard.gif" width="100%" alt="西南一楼庭院"></a><br>
+      <a href="https://raw.githubusercontent.com/ChenXiangYpily1234/Tongji-Atlas/0b50b67615dbc2a2d3a94e152602b7513d61ffc3/assets/campus/06-southwest-courtyard.gif"><img src="assets/campus/06-southwest-courtyard.webp" width="100%" alt="西南一楼庭院"></a><br>
       <sub>06</sub>　<strong>西南一楼庭院</strong>
     </td>
   </tr>
   <tr>
     <td width="50%" align="center">
-      <a href="assets/campus/07-pond-pavilion.gif"><img src="assets/campus/07-pond-pavilion.gif" width="100%" alt="三好坞亭台水光"></a><br>
+      <a href="https://raw.githubusercontent.com/ChenXiangYpily1234/Tongji-Atlas/0b50b67615dbc2a2d3a94e152602b7513d61ffc3/assets/campus/07-pond-pavilion.gif"><img src="assets/campus/07-pond-pavilion.webp" width="100%" alt="三好坞亭台水光"></a><br>
       <sub>07</sub>　<strong>三好坞亭台水光</strong>
     </td>
     <td width="50%" align="center">
-      <a href="assets/campus/08-sunlit-blossoms.gif"><img src="assets/campus/08-sunlit-blossoms.gif" width="100%" alt="花枝透日"></a><br>
+      <a href="https://raw.githubusercontent.com/ChenXiangYpily1234/Tongji-Atlas/0b50b67615dbc2a2d3a94e152602b7513d61ffc3/assets/campus/08-sunlit-blossoms.gif"><img src="assets/campus/08-sunlit-blossoms.webp" width="100%" alt="花枝透日"></a><br>
       <sub>08</sub>　<strong>花枝透日</strong>
     </td>
   </tr>
   <tr>
     <td width="50%" align="center">
-      <a href="assets/campus/09-sunset.gif"><img src="assets/campus/09-sunset.gif" width="100%" alt="衷和楼夕照"></a><br>
+      <a href="https://raw.githubusercontent.com/ChenXiangYpily1234/Tongji-Atlas/0b50b67615dbc2a2d3a94e152602b7513d61ffc3/assets/campus/09-sunset.gif"><img src="assets/campus/09-sunset.webp" width="100%" alt="衷和楼夕照"></a><br>
       <sub>09</sub>　<strong>衷和楼夕照</strong>
     </td>
     <td width="50%" align="center">

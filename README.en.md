@@ -5,47 +5,47 @@
 <table>
   <tr>
     <td width="50%" align="center">
-      <a href="assets/campus/01-main-gate.gif"><img src="assets/campus/01-main-gate.gif" width="100%" alt="Morning Light at the Main Gate"></a><br>
+      <a href="https://raw.githubusercontent.com/ChenXiangYpily1234/Tongji-Atlas/0b50b67615dbc2a2d3a94e152602b7513d61ffc3/assets/campus/01-main-gate.gif"><img src="assets/campus/01-main-gate.webp" width="100%" alt="Morning Light at the Main Gate"></a><br>
       <sub>01</sub>　<strong>Morning Light at the Main Gate</strong>
     </td>
     <td width="50%" align="center">
-      <a href="assets/campus/02-paper-plane.gif"><img src="assets/campus/02-paper-plane.gif" width="100%" alt="Paper Plane over the Lawn"></a><br>
+      <a href="https://raw.githubusercontent.com/ChenXiangYpily1234/Tongji-Atlas/0b50b67615dbc2a2d3a94e152602b7513d61ffc3/assets/campus/02-paper-plane.gif"><img src="assets/campus/02-paper-plane.webp" width="100%" alt="Paper Plane over the Lawn"></a><br>
       <sub>02</sub>　<strong>Paper Plane over the Lawn</strong>
     </td>
   </tr>
   <tr>
     <td width="50%" align="center">
-      <a href="assets/campus/03-cherry-rain.gif"><img src="assets/campus/03-cherry-rain.gif" width="100%" alt="Petal Shower on Aixiao Road"></a><br>
+      <a href="https://raw.githubusercontent.com/ChenXiangYpily1234/Tongji-Atlas/0b50b67615dbc2a2d3a94e152602b7513d61ffc3/assets/campus/03-cherry-rain.gif"><img src="assets/campus/03-cherry-rain.webp" width="100%" alt="Petal Shower on Aixiao Road"></a><br>
       <sub>03</sub>　<strong>Petal Shower on Aixiao Road</strong>
     </td>
     <td width="50%" align="center">
-      <a href="assets/campus/04-leaping-koi.gif"><img src="assets/campus/04-leaping-koi.gif" width="100%" alt="Leaping Koi at Sanhaowu Pond"></a><br>
+      <a href="https://raw.githubusercontent.com/ChenXiangYpily1234/Tongji-Atlas/0b50b67615dbc2a2d3a94e152602b7513d61ffc3/assets/campus/04-leaping-koi.gif"><img src="assets/campus/04-leaping-koi.webp" width="100%" alt="Leaping Koi at Sanhaowu Pond"></a><br>
       <sub>04</sub>　<strong>Leaping Koi at Sanhaowu Pond</strong>
     </td>
   </tr>
   <tr>
     <td width="50%" align="center">
-      <a href="assets/campus/05-glass-facade.gif"><img src="assets/campus/05-glass-facade.gif" width="100%" alt="Clouds Reflected in Zhonghe Tower"></a><br>
+      <a href="https://raw.githubusercontent.com/ChenXiangYpily1234/Tongji-Atlas/0b50b67615dbc2a2d3a94e152602b7513d61ffc3/assets/campus/05-glass-facade.gif"><img src="assets/campus/05-glass-facade.webp" width="100%" alt="Clouds Reflected in Zhonghe Tower"></a><br>
       <sub>05</sub>　<strong>Clouds Reflected in Zhonghe Tower</strong>
     </td>
     <td width="50%" align="center">
-      <a href="assets/campus/06-southwest-courtyard.gif"><img src="assets/campus/06-southwest-courtyard.gif" width="100%" alt="Southwest Dormitory No. 1"></a><br>
+      <a href="https://raw.githubusercontent.com/ChenXiangYpily1234/Tongji-Atlas/0b50b67615dbc2a2d3a94e152602b7513d61ffc3/assets/campus/06-southwest-courtyard.gif"><img src="assets/campus/06-southwest-courtyard.webp" width="100%" alt="Southwest Dormitory No. 1"></a><br>
       <sub>06</sub>　<strong>Southwest Dormitory No. 1</strong>
     </td>
   </tr>
   <tr>
     <td width="50%" align="center">
-      <a href="assets/campus/07-pond-pavilion.gif"><img src="assets/campus/07-pond-pavilion.gif" width="100%" alt="Ripples by the Pavilion"></a><br>
+      <a href="https://raw.githubusercontent.com/ChenXiangYpily1234/Tongji-Atlas/0b50b67615dbc2a2d3a94e152602b7513d61ffc3/assets/campus/07-pond-pavilion.gif"><img src="assets/campus/07-pond-pavilion.webp" width="100%" alt="Ripples by the Pavilion"></a><br>
       <sub>07</sub>　<strong>Ripples by the Pavilion</strong>
     </td>
     <td width="50%" align="center">
-      <a href="assets/campus/08-sunlit-blossoms.gif"><img src="assets/campus/08-sunlit-blossoms.gif" width="100%" alt="Sunlight through the Blossoms"></a><br>
+      <a href="https://raw.githubusercontent.com/ChenXiangYpily1234/Tongji-Atlas/0b50b67615dbc2a2d3a94e152602b7513d61ffc3/assets/campus/08-sunlit-blossoms.gif"><img src="assets/campus/08-sunlit-blossoms.webp" width="100%" alt="Sunlight through the Blossoms"></a><br>
       <sub>08</sub>　<strong>Sunlight through the Blossoms</strong>
     </td>
   </tr>
   <tr>
     <td width="50%" align="center">
-      <a href="assets/campus/09-sunset.gif"><img src="assets/campus/09-sunset.gif" width="100%" alt="Sunset over Zhonghe Tower"></a><br>
+      <a href="https://raw.githubusercontent.com/ChenXiangYpily1234/Tongji-Atlas/0b50b67615dbc2a2d3a94e152602b7513d61ffc3/assets/campus/09-sunset.gif"><img src="assets/campus/09-sunset.webp" width="100%" alt="Sunset over Zhonghe Tower"></a><br>
       <sub>09</sub>　<strong>Sunset over Zhonghe Tower</strong>
     </td>
     <td width="50%" align="center">
