@@ -1,6 +1,6 @@
 # 同济山河志 · 四平路校区三维全景
 
-**简体中文** | [English](README.en.md)　·　[下载模型与解压说明](#解压与打开)
+**简体中文** | [English](README.en.md)　·　[最新版本](https://github.com/ChenXiangYpily1234/Tongji-Atlas/releases/latest)　·　[下载模型与解压说明](#解压与打开)
 
 <table>
   <tr>
@@ -99,7 +99,9 @@
 
 ## 解压与打开
 
-[下载 Tongji-Siping-Campus.7z](https://github.com/ChenXiangYpily1234/Tongji-Atlas/releases/download/v1.1.0/Tongji-Siping-Campus.7z)（220.76 MiB）。校园压缩包无需密码，解压后约 1.43 GiB，建议预留至少 2 GiB 可用空间。
+从[最新发布页](https://github.com/ChenXiangYpily1234/Tongji-Atlas/releases/latest)的 **Assets** 下载 `Tongji-Siping-Campus.7z`。GitHub 自动生成的 **Source code** 压缩包不包含 Blender 模型。
+
+[v1.1.0 模型下载](https://github.com/ChenXiangYpily1234/Tongji-Atlas/releases/download/v1.1.0/Tongji-Siping-Campus.7z)（220.76 MiB）。校园压缩包无需密码，解压后约 1.43 GiB，建议预留至少 2 GiB 可用空间。
 
 1. 使用支持 7z 格式的解压工具打开压缩包。Windows 可使用 [7-Zip](https://www.7-zip.org/)，macOS 可使用 [Keka](https://www.keka.io/zh-cn/)。
 2. 选择「解压到」并指定目标文件夹。解压完成后，找到 `同济大学四平路校区.blend`。
@@ -115,7 +117,7 @@
 
 ## 文件校验
 
-若解压时报错，可将下载文件的 SHA-256 与下列值比对。若不一致，请重新下载。
+下方校验值仅适用于 v1.1.0。下载其他版本时，请以对应发布页的 SHA-256 为准。
 
 ```text
 69e9af4dc26f132df6cbbdc7a061f2404a7e2442d5b923ccee6572cca559b06b  Tongji-Siping-Campus.7z
