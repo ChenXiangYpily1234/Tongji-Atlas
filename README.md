@@ -1,4 +1,6 @@
-# 同济大学四平路校区三维模型
+# 同济山河志 · 四平路校区三维全景
+
+**Tongji Atlas** · 同济大学四平路校区可编辑三维模型
 
 本项目提供同济大学四平路校区的可编辑 Blender 模型，包含四平路正门、图书馆、教学南北楼、西南一楼、大礼堂、三好坞及校园道路和植被。部分建筑细节依据照片和公开资料估算，适合校园场景展示与创作。
 
@@ -6,7 +8,7 @@
 
 ## 解压与打开
 
-[下载 Tongji-Siping-Campus.7z](https://github.com/ChenXiangYpily1234/Tongji-Siping-Campus/releases/download/v1.0.0/Tongji-Siping-Campus.7z)（214.46 MiB）。校园压缩包无需密码，解压后约 1.42 GiB，建议预留至少 2 GiB 可用空间。
+[下载 Tongji-Siping-Campus.7z](https://github.com/ChenXiangYpily1234/Tongji-Atlas/releases/download/v1.0.0/Tongji-Siping-Campus.7z)（214.46 MiB）。校园压缩包无需密码，解压后约 1.42 GiB，建议预留至少 2 GiB 可用空间。
 
 1. 使用支持 7z 格式的解压工具打开压缩包。Windows 可使用 [7-Zip](https://www.7-zip.org/)，macOS 可使用 [Keka](https://www.keka.io/zh-cn/)。
 2. 选择「解压到」并指定目标文件夹。解压完成后，找到 `同济大学四平路校区.blend`。
