@@ -89,6 +89,8 @@
   </tr>
 </table>
 
+在 Blender 顶栏的场景菜单中，可切换到 **09 衷和楼雁影**、**11 三好坞冰雕** 或 **12 正门蓝调**。这三个场景共用校园模型，各自带有动画和配乐。选择 **01–12 四季配乐** 可按画廊顺序播放全部曲目。网页动图静音，点击图下的「试听配乐」可单独收听。
+
 **Tongji Atlas** · 同济大学四平路校区可编辑三维模型
 
 本项目提供同济大学四平路校区的可编辑 Blender 模型，包含四平路正门、图书馆、教学南北楼、西南一楼、大礼堂、三好坞及校园道路和植被。部分建筑细节依据照片和公开资料估算，适合校园场景展示与创作。
@@ -97,7 +99,7 @@
 
 ## 解压与打开
 
-[下载 Tongji-Siping-Campus.7z](https://github.com/ChenXiangYpily1234/Tongji-Atlas/releases/download/v1.0.0/Tongji-Siping-Campus.7z)（214.46 MiB）。校园压缩包无需密码，解压后约 1.42 GiB，建议预留至少 2 GiB 可用空间。
+[下载 Tongji-Siping-Campus.7z](https://github.com/ChenXiangYpily1234/Tongji-Atlas/releases/download/v1.1.0/Tongji-Siping-Campus.7z)（220.76 MiB）。校园压缩包无需密码，解压后约 1.43 GiB，建议预留至少 2 GiB 可用空间。
 
 1. 使用支持 7z 格式的解压工具打开压缩包。Windows 可使用 [7-Zip](https://www.7-zip.org/)，macOS 可使用 [Keka](https://www.keka.io/zh-cn/)。
 2. 选择「解压到」并指定目标文件夹。解压完成后，找到 `同济大学四平路校区.blend`。
@@ -116,7 +118,7 @@
 若解压时报错，可将下载文件的 SHA-256 与下列值比对。若不一致，请重新下载。
 
 ```text
-698ca1b3ddda1f94e045f0d20a1e2bc5dc8272f76c07aa89c4cf550775bfab18  Tongji-Siping-Campus.7z
+69e9af4dc26f132df6cbbdc7a061f2404a7e2442d5b923ccee6572cca559b06b  Tongji-Siping-Campus.7z
 ```
 
 校园道路和建筑轮廓参考 [© OpenStreetMap 贡献者](https://www.openstreetmap.org/copyright)，建筑外观参考[同济大学「建筑可阅读」图集](https://photo.tongji.edu.cn/zt/jzkyd.htm)。

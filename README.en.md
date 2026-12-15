@@ -89,13 +89,15 @@
   </tr>
 </table>
 
+Use the scene selector in Blender’s top bar to open **09 · 衷和楼雁影** (geese at sunset), **11 · 三好坞冰雕** (ice fountain) or **12 · 正门蓝调** (blue hour). Each scene shares the campus geometry and has its own animation and score. Select **01–12 · 四季配乐** to play all twelve tracks in gallery order. The animated previews are silent. Use **Listen** below each image to hear its track.
+
 Explore Tongji University’s Siping Campus in an editable Blender scene. The model includes the main gate, library, North and South Teaching Buildings, Southwest Dormitory No. 1, Grand Auditorium, Sanhaowu Pond, campus roads and vegetation. Some architectural details were estimated from photographs and public records.
 
 > The statue model is currently withheld due to risk management considerations. The campus scene opens independently without it.
 
 ## Download and open the model
 
-[Download Tongji-Siping-Campus.7z](https://github.com/ChenXiangYpily1234/Tongji-Atlas/releases/download/v1.0.0/Tongji-Siping-Campus.7z) (214.46 MiB). No password is required. The extracted file is about 1.42 GiB. Allow at least 2 GiB of free disk space.
+[Download Tongji-Siping-Campus.7z](https://github.com/ChenXiangYpily1234/Tongji-Atlas/releases/download/v1.1.0/Tongji-Siping-Campus.7z) (220.76 MiB). No password is required. The extracted file is about 1.43 GiB. Allow at least 2 GiB of free disk space.
 
 1. Open the archive with a tool that supports 7z, such as [7-Zip](https://www.7-zip.org/) on Windows or [Keka](https://www.keka.io/en/) on macOS.
 2. Extract the archive into a folder of your choice. Look for `同济大学四平路校区.blend`.
@@ -114,7 +116,7 @@ If your installation uses `7z` as the command name, replace `7zz` with `7z`.
 If extraction fails, compare the SHA-256 checksum of your download with the value below. Download the archive again if the checksums differ.
 
 ```text
-698ca1b3ddda1f94e045f0d20a1e2bc5dc8272f76c07aa89c4cf550775bfab18  Tongji-Siping-Campus.7z
+69e9af4dc26f132df6cbbdc7a061f2404a7e2442d5b923ccee6572cca559b06b  Tongji-Siping-Campus.7z
 ```
 
 Campus roads and building footprints are based on data from [© OpenStreetMap contributors](https://www.openstreetmap.org/copyright). Architectural references include [Tongji University’s campus architecture gallery](https://photo.tongji.edu.cn/zt/jzkyd.htm).
