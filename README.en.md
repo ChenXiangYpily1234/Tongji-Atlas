@@ -1,6 +1,6 @@
 # Tongji Atlas · Siping Campus in 3D
 
-[简体中文](README.md) | **English**　·　[Download and open the model](#download-and-open-the-model)
+[简体中文](README.md) | **English**　·　[Latest release](https://github.com/ChenXiangYpily1234/Tongji-Atlas/releases/latest)　·　[Download and open the model](#download-and-open-the-model)
 
 <table>
   <tr>
@@ -97,7 +97,9 @@ Explore Tongji University’s Siping Campus in an editable Blender scene. The mo
 
 ## Download and open the model
 
-[Download Tongji-Siping-Campus.7z](https://github.com/ChenXiangYpily1234/Tongji-Atlas/releases/download/v1.1.0/Tongji-Siping-Campus.7z) (220.76 MiB). No password is required. The extracted file is about 1.43 GiB. Allow at least 2 GiB of free disk space.
+Download `Tongji-Siping-Campus.7z` from **Assets** on the [latest release page](https://github.com/ChenXiangYpily1234/Tongji-Atlas/releases/latest). GitHub’s auto-generated **Source code** archives do not include the Blender model.
+
+[Download the v1.1.0 model](https://github.com/ChenXiangYpily1234/Tongji-Atlas/releases/download/v1.1.0/Tongji-Siping-Campus.7z) (220.76 MiB). No password is required. The extracted file is about 1.43 GiB. Allow at least 2 GiB of free disk space.
 
 1. Open the archive with a tool that supports 7z, such as [7-Zip](https://www.7-zip.org/) on Windows or [Keka](https://www.keka.io/en/) on macOS.
 2. Extract the archive into a folder of your choice. Look for `同济大学四平路校区.blend`.
@@ -113,7 +115,7 @@ If your installation uses `7z` as the command name, replace `7zz` with `7z`.
 
 ## Verify the download
 
-If extraction fails, compare the SHA-256 checksum of your download with the value below. Download the archive again if the checksums differ.
+The checksum below is for v1.1.0 only. For other versions, use the SHA-256 checksum on the corresponding release page.
 
 ```text
 69e9af4dc26f132df6cbbdc7a061f2404a7e2442d5b923ccee6572cca559b06b  Tongji-Siping-Campus.7z
