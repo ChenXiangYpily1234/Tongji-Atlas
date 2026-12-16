@@ -101,7 +101,7 @@
 
 从[最新发布页](https://github.com/ChenXiangYpily1234/Tongji-Atlas/releases/latest)的 **Assets** 下载 `Tongji-Siping-Campus.7z`。GitHub 自动生成的 **Source code** 压缩包不包含 Blender 模型。
 
-[v1.1.0 模型下载](https://github.com/ChenXiangYpily1234/Tongji-Atlas/releases/download/v1.1.0/Tongji-Siping-Campus.7z)（220.76 MiB）。校园压缩包无需密码，解压后约 1.43 GiB，建议预留至少 2 GiB 可用空间。
+[v1.1.1 模型下载](https://github.com/ChenXiangYpily1234/Tongji-Atlas/releases/download/v1.1.1/Tongji-Siping-Campus.7z)（284.75 MiB）。校园压缩包无需密码，解压后约 1.43 GiB，建议预留至少 2 GiB 可用空间。
 
 1. 使用支持 7z 格式的解压工具打开压缩包。Windows 可使用 [7-Zip](https://www.7-zip.org/)，macOS 可使用 [Keka](https://www.keka.io/zh-cn/)。
 2. 选择「解压到」并指定目标文件夹。解压完成后，找到 `同济大学四平路校区.blend`。
@@ -117,10 +117,10 @@
 
 ## 文件校验
 
-下方校验值仅适用于 v1.1.0。下载其他版本时，请以对应发布页的 SHA-256 为准。
+下方校验值仅适用于 v1.1.1。下载其他版本时，请以对应发布页的 SHA-256 为准。
 
 ```text
-69e9af4dc26f132df6cbbdc7a061f2404a7e2442d5b923ccee6572cca559b06b  Tongji-Siping-Campus.7z
+1a1087c890502745d9346c909527c649839d7a0a3f01be4eb3d9ae7fa16a7b40  Tongji-Siping-Campus.7z
 ```
 
 校园道路和建筑轮廓参考 [© OpenStreetMap 贡献者](https://www.openstreetmap.org/copyright)，建筑外观参考[同济大学「建筑可阅读」图集](https://photo.tongji.edu.cn/zt/jzkyd.htm)。

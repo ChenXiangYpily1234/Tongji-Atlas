@@ -99,7 +99,7 @@ Explore Tongji University’s Siping Campus in an editable Blender scene. The mo
 
 Download `Tongji-Siping-Campus.7z` from **Assets** on the [latest release page](https://github.com/ChenXiangYpily1234/Tongji-Atlas/releases/latest). GitHub’s auto-generated **Source code** archives do not include the Blender model.
 
-[Download the v1.1.0 model](https://github.com/ChenXiangYpily1234/Tongji-Atlas/releases/download/v1.1.0/Tongji-Siping-Campus.7z) (220.76 MiB). No password is required. The extracted file is about 1.43 GiB. Allow at least 2 GiB of free disk space.
+[Download the v1.1.1 model](https://github.com/ChenXiangYpily1234/Tongji-Atlas/releases/download/v1.1.1/Tongji-Siping-Campus.7z) (284.75 MiB). No password is required. The extracted file is about 1.43 GiB. Allow at least 2 GiB of free disk space.
 
 1. Open the archive with a tool that supports 7z, such as [7-Zip](https://www.7-zip.org/) on Windows or [Keka](https://www.keka.io/en/) on macOS.
 2. Extract the archive into a folder of your choice. Look for `同济大学四平路校区.blend`.
@@ -115,10 +115,10 @@ If your installation uses `7z` as the command name, replace `7zz` with `7z`.
 
 ## Verify the download
 
-The checksum below is for v1.1.0 only. For other versions, use the SHA-256 checksum on the corresponding release page.
+The checksum below is for v1.1.1 only. For other versions, use the SHA-256 checksum on the corresponding release page.
 
 ```text
-69e9af4dc26f132df6cbbdc7a061f2404a7e2442d5b923ccee6572cca559b06b  Tongji-Siping-Campus.7z
+1a1087c890502745d9346c909527c649839d7a0a3f01be4eb3d9ae7fa16a7b40  Tongji-Siping-Campus.7z
 ```
 
 Campus roads and building footprints are based on data from [© OpenStreetMap contributors](https://www.openstreetmap.org/copyright). Architectural references include [Tongji University’s campus architecture gallery](https://photo.tongji.edu.cn/zt/jzkyd.htm).
