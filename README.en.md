@@ -97,7 +97,7 @@ Explore Tongji University’s Siping Campus in an editable Blender scene. The mo
 
 ## Download and open the model
 
-Download `Tongji-Siping-Campus.7z` from **Assets** on the [latest release page](https://github.com/ChenXiangYpily1234/Tongji-Atlas/releases/latest). GitHub’s auto-generated **Source code** archives do not include the Blender model.
+Download `Tongji-Siping-Campus.7z` from **Assets** on the [v1.1.1 release page](https://github.com/ChenXiangYpily1234/Tongji-Atlas/releases/tag/v1.1.1). GitHub’s auto-generated **Source code** archives do not include the Blender model.
 
 [Download the v1.1.1 model](https://github.com/ChenXiangYpily1234/Tongji-Atlas/releases/download/v1.1.1/Tongji-Siping-Campus.7z) (284.75 MiB). No password is required. The extracted file is about 1.43 GiB. Allow at least 2 GiB of free disk space.
 
@@ -136,6 +136,10 @@ I also modeled the statue of Chairman Mao. For risk management reasons, a ready-
 1. **Prepare six views.** Use Banana or GPT-Image with the same reference photos to generate front, back, left, right, top and bottom views. Keep the pose and proportions consistent. Check the arm angle, coat hem and pedestal width across views.
 2. **Generate a base mesh.** Use Tencent’s multi-view model [tencent/Hunyuan3D-2mv](https://huggingface.co/tencent/Hunyuan3D-2mv) with the FP16 weights in `hunyuan3d-dit-v2-mv/model.fp16.safetensors`. Following the official example, pass the front, left and rear images as `front`, `left` and `back`. Keep the other three views for visual checks in Blender.
 3. **Refine the mesh in Blender.** Import the mesh and compare its silhouette in orthographic view with the six images and original photos. Adjust the figure’s scale relative to the pedestal before refining the fingers, fabric folds and details on the back.
+
+## Siping Campus Reproduction Materials
+
+Source scripts and textures are in [`siping-campus/`](siping-campus/). Download the complete scene data from [Tongji-Siping-Reproducibility-Data.tar.gz](https://github.com/ChenXiangYpily1234/Tongji-Atlas/releases/download/v1.2.0/Tongji-Siping-Reproducibility-Data.tar.gz).
 
 ## Jiading Campus Model
 
