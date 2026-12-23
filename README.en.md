@@ -139,4 +139,4 @@ I also modeled the statue of Chairman Mao. For risk management reasons, a ready-
 
 ## Jiading Campus Model
 
-Download the Jiading Blender model from the [v1.2.0 release](https://github.com/ChenXiangYpily1234/Tongji-Atlas/releases/tag/v1.2.0). The source scripts and base-map data are available in [`jiading-campus/`](jiading-campus/).
+Download **[`Tongji-Jiading-Campus.zip`](https://github.com/ChenXiangYpily1234/Tongji-Atlas/releases/download/v1.2.0/Tongji-Jiading-Campus.zip)** for the Jiading Blender model. Do not download **Source code (zip)** or **Source code (tar.gz)** from the bottom of the release page. GitHub generates those source archives automatically, and they do not contain this Blender model. The source scripts and base-map data are available in [`jiading-campus/`](jiading-campus/).

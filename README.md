@@ -98,9 +98,11 @@
 | 校区 | 模型下载 | 源码与资料 |
 | --- | --- | --- |
 | 四平路校区 | [Tongji-Siping-Campus.7z（最新 Release）](https://github.com/ChenXiangYpily1234/Tongji-Atlas/releases/latest) | 见仓库现有文件与说明 |
-| 嘉定校区 | [Tongji-Jiading-Campus.zip（v1.2.0）](https://github.com/ChenXiangYpily1234/Tongji-Atlas/releases/download/v1.2.0/Tongji-Jiading-Campus.zip) | [`jiading-campus/`](jiading-campus/) |
+| 嘉定校区 | **[下载 Tongji-Jiading-Campus.zip](https://github.com/ChenXiangYpily1234/Tongji-Atlas/releases/download/v1.2.0/Tongji-Jiading-Campus.zip)** | [`jiading-campus/`](jiading-campus/) |
 
 嘉定校区目录中的 `source/` 保存制作脚本与剧本说明，`reference/` 保存底图数据。仓库不保留成片视频、渲染分片或临时帧。
+
+> **下载提示**：在 Release 页面请下载附件 **`Tongji-Jiading-Campus.zip`**。页面底部的 **Source code (zip)** 和 **Source code (tar.gz)** 是 GitHub 自动生成的仓库源码包，不是 Blender 模型，不能替代模型下载。
 
 **Tongji Atlas** · 同济大学四平路校区可编辑三维模型
 
@@ -152,4 +154,4 @@
 
 ## 嘉定校区模型
 
-嘉定校区 Blender 模型压缩包可从 [v1.2.0 Release](https://github.com/ChenXiangYpily1234/Tongji-Atlas/releases/tag/v1.2.0) 下载。制作源码和底图资料见 [`jiading-campus/`](jiading-campus/)。
+嘉定校区 Blender 模型请直接下载 **[`Tongji-Jiading-Campus.zip`](https://github.com/ChenXiangYpily1234/Tongji-Atlas/releases/download/v1.2.0/Tongji-Jiading-Campus.zip)**。请不要下载 Release 页面底部的 **Source code (zip)** 或 **Source code (tar.gz)**，它们是 GitHub 自动生成的源码包，不包含该 Blender 模型。制作源码和底图资料见 [`jiading-campus/`](jiading-campus/)。
