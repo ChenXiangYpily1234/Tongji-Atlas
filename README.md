@@ -1,4 +1,4 @@
-# 同济山河志 · 四平路校区三维全景
+# 同济山河志 · 同济大学校园三维模型
 
 **简体中文** | [English](README.en.md)　·　[最新版本](https://github.com/ChenXiangYpily1234/Tongji-Atlas/releases/latest)　·　[下载模型与解压说明](#解压与打开)
 
@@ -91,6 +91,17 @@
 
 在 Blender 顶栏的场景菜单中，可切换到 **09 衷和楼雁影**、**11 三好坞冰雕** 或 **12 正门蓝调**。这三个场景共用校园模型，各自带有动画和配乐。选择 **01–12 四季配乐** 可按画廊顺序播放全部曲目。网页动图静音，点击图下的「试听配乐」可单独收听。
 
+本仓库收录同济大学四平路校区与嘉定校区的可编辑 Blender 资产、制作源码和参考资料。
+
+## 校区与下载
+
+| 校区 | 模型下载 | 源码与资料 |
+| --- | --- | --- |
+| 四平路校区 | [Tongji-Siping-Campus.7z（最新 Release）](https://github.com/ChenXiangYpily1234/Tongji-Atlas/releases/latest) | 见仓库现有文件与说明 |
+| 嘉定校区 | [Tongji-Jiading-Campus.zip（v1.2.0）](https://github.com/ChenXiangYpily1234/Tongji-Atlas/releases/download/v1.2.0/Tongji-Jiading-Campus.zip) | [`jiading-campus/`](jiading-campus/) |
+
+嘉定校区目录中的 `source/` 保存制作脚本与剧本说明，`reference/` 保存底图数据。仓库不保留成片视频、渲染分片或临时帧。
+
 **Tongji Atlas** · 同济大学四平路校区可编辑三维模型
 
 本项目提供同济大学四平路校区的可编辑 Blender 模型，包含四平路正门、图书馆、教学南北楼、西南一楼、大礼堂、三好坞及校园道路和植被。部分建筑细节依据照片和公开资料估算，适合校园场景展示与创作。
@@ -141,4 +152,4 @@
 
 ## 嘉定校区模型
 
-嘉定校区的制作源码和底图资料见 [`jiading-campus/`](jiading-campus/)。Blender 模型压缩包请从 Releases 下载 `Tongji-Jiading-Campus.zip`。
+嘉定校区 Blender 模型压缩包可从 [v1.2.0 Release](https://github.com/ChenXiangYpily1234/Tongji-Atlas/releases/tag/v1.2.0) 下载。制作源码和底图资料见 [`jiading-campus/`](jiading-campus/)。
