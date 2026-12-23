@@ -97,7 +97,7 @@
 
 | 校区 | 模型下载 | 源码与资料 |
 | --- | --- | --- |
-| 四平路校区 | [Tongji-Siping-Campus.7z（最新 Release）](https://github.com/ChenXiangYpily1234/Tongji-Atlas/releases/latest) | 见仓库现有文件与说明 |
+| 四平路校区 | [Tongji-Siping-Campus.7z（最新 Release）](https://github.com/ChenXiangYpily1234/Tongji-Atlas/releases/latest) | [`siping-campus/`](siping-campus/) |
 | 嘉定校区 | **[下载 Tongji-Jiading-Campus.zip](https://github.com/ChenXiangYpily1234/Tongji-Atlas/releases/download/v1.2.0/Tongji-Jiading-Campus.zip)** | [`jiading-campus/`](jiading-campus/) |
 
 嘉定校区目录中的 `source/` 保存制作脚本与剧本说明，`reference/` 保存底图数据。仓库不保留成片视频、渲染分片或临时帧。
