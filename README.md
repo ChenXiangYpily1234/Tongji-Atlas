@@ -138,3 +138,7 @@
 1. **准备六视图。** 用 Banana 或 GPT-Image 根据同一组参考照片生成正面、背面、左侧、右侧、俯视和仰视图。保持姿势和比例一致，尤其要检查手臂的角度、衣摆的高度和底座的宽度。
 2. **生成初模。** 使用腾讯混元的多视图模型 [tencent/Hunyuan3D-2mv](https://huggingface.co/tencent/Hunyuan3D-2mv)，选择 `hunyuan3d-dit-v2-mv` 目录下的 FP16 权重 `model.fp16.safetensors`。按照官方示例，把正面、左侧和背面图分别传给 `front`、`left` 和 `back`，生成三维网格。其余三张图留作精修参考。
 3. **在 Blender 里精修。** 导入网格，切换到正交视图，对照六视图和原始照片检查轮廓。先调整人物与底座的比例，再修整手指、衣褶和背面细节。
+
+## 嘉定校区模型
+
+嘉定校区的制作源码和底图资料见 [`jiading-campus/`](jiading-campus/)。Blender 模型压缩包请从 Releases 下载 `Tongji-Jiading-Campus.zip`。

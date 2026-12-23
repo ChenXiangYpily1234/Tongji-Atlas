@@ -136,3 +136,7 @@ I also modeled the statue of Chairman Mao. For risk management reasons, a ready-
 1. **Prepare six views.** Use Banana or GPT-Image with the same reference photos to generate front, back, left, right, top and bottom views. Keep the pose and proportions consistent. Check the arm angle, coat hem and pedestal width across views.
 2. **Generate a base mesh.** Use Tencent’s multi-view model [tencent/Hunyuan3D-2mv](https://huggingface.co/tencent/Hunyuan3D-2mv) with the FP16 weights in `hunyuan3d-dit-v2-mv/model.fp16.safetensors`. Following the official example, pass the front, left and rear images as `front`, `left` and `back`. Keep the other three views for visual checks in Blender.
 3. **Refine the mesh in Blender.** Import the mesh and compare its silhouette in orthographic view with the six images and original photos. Adjust the figure’s scale relative to the pedestal before refining the fingers, fabric folds and details on the back.
+
+## Jiading Campus Model
+
+The Jiading campus source scripts and reference data are available in [`jiading-campus/`](jiading-campus/). Download the Blender model archive `Tongji-Jiading-Campus.zip` from Releases.
