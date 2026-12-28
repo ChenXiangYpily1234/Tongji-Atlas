@@ -1,6 +1,28 @@
-# Tongji Atlas · Siping Campus in 3D
+# Tongji Atlas · Siping and Jiading Campuses
 
-[简体中文](README.md) | **English**　·　[Latest release](https://github.com/ChenXiangYpily1234/Tongji-Atlas/releases/latest)　·　[Download and open the model](#download-and-open-the-model)
+[简体中文](README.md) · **English**　·　[GitHub Releases](https://github.com/ChenXiangYpily1234/Tongji-Atlas/releases)
+
+Explore a year at Siping, from spring blossoms on Aixiao Road to winter snow at Sanhaowu. At Jiading, follow an 84-second journey from the first light on the campus stone to sunset on the lake.
+
+| Siping Campus | Jiading Campus |
+| :---: | :---: |
+| Four seasons · 12 views and scores | In the Same Boat · From Dawn to Sunset |
+| **[Download Siping](https://github.com/ChenXiangYpily1234/Tongji-Atlas/releases/download/v1.1.1/Tongji-Siping-Campus.7z)** | **[Download Jiading](https://github.com/ChenXiangYpily1234/Tongji-Atlas/releases/download/v1.2.0/Tongji-Jiading-Campus.zip)** |
+| 7z · 284.75 MiB · Blender 5.2.5 LTS | ZIP · 313.6 MiB · Blender 5.3.1 |
+| [Seasonal gallery](#siping) · [Source and textures](siping-campus/) | [Camera route](#jiading) · [Scripts and map](jiading-campus/) |
+
+Each model archive contains a standalone Blender project. Use the download links above. GitHub’s automatic Source code archives contain only the repository files.
+
+<a id="siping"></a>
+
+## Siping Campus · Four Seasons
+
+Extract the 7z archive and open `同济大学四平路校区.blend`. Explore the main gate, library, North and South Teaching Buildings, Southwest Dormitory No. 1, Grand Auditorium and Sanhaowu.
+
+Use the scene selector in Blender’s top bar to open **09 · 衷和楼雁影** (geese at sunset), **11 · 三好坞冰雕** (ice fountain) or **12 · 正门蓝调** (blue hour). Each scene shares the campus geometry and has its own animation and score. Select **01–12 · 四季配乐** to play all twelve tracks in gallery order. The animated previews are silent. Use **Listen** below each image to hear its track.
+
+<details>
+<summary><strong>Explore the four seasons · 12 animations and scores</strong></summary>
 
 <table>
   <tr>
@@ -89,15 +111,10 @@
   </tr>
 </table>
 
-Use the scene selector in Blender’s top bar to open **09 · 衷和楼雁影** (geese at sunset), **11 · 三好坞冰雕** (ice fountain) or **12 · 正门蓝调** (blue hour). Each scene shares the campus geometry and has its own animation and score. Select **01–12 · 四季配乐** to play all twelve tracks in gallery order. The animated previews are silent. Use **Listen** below each image to hear its track.
+</details>
 
-Explore Tongji University’s Siping Campus in an editable Blender scene. The model includes the main gate, library, North and South Teaching Buildings, Southwest Dormitory No. 1, Grand Auditorium, Sanhaowu Pond, campus roads and vegetation. Some architectural details were estimated from photographs and public records.
-
-> The statue model is currently withheld due to risk management considerations. The campus scene opens independently without it.
-
-## Download and open the model
-
-Download `Tongji-Siping-Campus.7z` from **Assets** on the [v1.1.1 release page](https://github.com/ChenXiangYpily1234/Tongji-Atlas/releases/tag/v1.1.1). GitHub’s auto-generated **Source code** archives do not include the Blender model.
+<details>
+<summary><strong>Extraction and checksum</strong></summary>
 
 [Download the v1.1.1 model](https://github.com/ChenXiangYpily1234/Tongji-Atlas/releases/download/v1.1.1/Tongji-Siping-Campus.7z) (284.75 MiB). No password is required. The extracted file is about 1.43 GiB. Allow at least 2 GiB of free disk space.
 
@@ -121,6 +138,53 @@ The checksum below is for v1.1.1 only. For other versions, use the SHA-256 check
 1a1087c890502745d9346c909527c649839d7a0a3f01be4eb3d9ae7fa16a7b40  Tongji-Siping-Campus.7z
 ```
 
+</details>
+
+<a id="jiading"></a>
+
+## Jiading Campus · In the Same Boat
+
+Extract the ZIP and open `同舟·从拂晓到日落·全校区.blend` in Blender 5.3.1. The campus, library interior and animation share a single scene. Three textures and the stereo soundtrack are packed into the project.
+
+Press Numpad 0 in the 3D viewport to toggle the camera view. Press Space to play the 2,520-frame sequence at 30 fps. The archive includes a shot list, route map and credits.
+
+<details>
+<summary><strong>Explore the camera route · 15 stops and a timeline</strong></summary>
+
+![Jiading Campus](assets/jiading/camera-route.png)
+
+| Time | Camera route |
+| --- | --- |
+| 0–19 s | Dawn at the campus stone, then Tongxin, Tongde, Jiren and Jishi buildings |
+| 19–35 s | The lawn, cherry avenue, circular skylight, aerial view and empty boat |
+| 35–52 s | Mantianxing Plaza, gymnasium and athletics track |
+| 52–68 s | Jiading Library, the curved seventh-floor desk, space elevator and Wenquetang Hall |
+| 68–84 s | Three rowers at sunset and the closing sequence |
+
+</details>
+
+<details>
+<summary><strong>Project notes and checksum</strong></summary>
+
+Building details and interior routes are estimates based on public references. The space elevator is fictional. Water, exhaust and the finale use additional Metal rendering and compositing. The Blender viewport and rendered film differ. The archive excludes video and render caches.
+
+SHA-256
+
+```text
+f3fba3405da190dfede1431c449da49982513f01ea2108ca7d97891e3cfde1f2  Tongji-Jiading-Campus.zip
+```
+
+</details>
+
+## Modeling and project files
+
+**Siping Campus**　Source scripts and textures are in [`siping-campus/`](siping-campus/). Download the complete scene data from [Tongji-Siping-Reproducibility-Data.tar.gz](https://github.com/ChenXiangYpily1234/Tongji-Atlas/releases/download/v1.2.0/Tongji-Siping-Reproducibility-Data.tar.gz).
+
+**Jiading Campus**　The [Jiading scripts and base map](jiading-campus/) document the base model. For the full library interior and camera animation, use the Jiading ZIP above.
+
+<details>
+<summary><strong>Siping · Architecture and modeling</strong></summary>
+
 Campus roads and building footprints are based on data from [© OpenStreetMap contributors](https://www.openstreetmap.org/copyright). Architectural references include [Tongji University’s campus architecture gallery](https://photo.tongji.edu.cn/zt/jzkyd.htm).
 
 ## Modeling workflow and architectural review
@@ -129,7 +193,12 @@ The campus was modeled in Blender with assistance from GPT6.3Astra and guidance 
 
 Southwest Dormitory No. 1, for example, has one entrance at each end of the building, north and south, with no doorway in the intervening wall. Where the available images were inconclusive, details were estimated from visible façade proportions and the spacing of adjacent architectural elements.
 
-## Making your own statue
+</details>
+
+<details>
+<summary><strong>Siping · Statue modeling notes</strong></summary>
+
+> The statue model is currently withheld due to risk management considerations. The campus scene opens independently without it.
 
 I also modeled the statue of Chairman Mao. For risk management reasons, a ready-to-use copy is currently unavailable. Here’s one way to make your own.
 
@@ -137,10 +206,4 @@ I also modeled the statue of Chairman Mao. For risk management reasons, a ready-
 2. **Generate a base mesh.** Use Tencent’s multi-view model [tencent/Hunyuan3D-2mv](https://huggingface.co/tencent/Hunyuan3D-2mv) with the FP16 weights in `hunyuan3d-dit-v2-mv/model.fp16.safetensors`. Following the official example, pass the front, left and rear images as `front`, `left` and `back`. Keep the other three views for visual checks in Blender.
 3. **Refine the mesh in Blender.** Import the mesh and compare its silhouette in orthographic view with the six images and original photos. Adjust the figure’s scale relative to the pedestal before refining the fingers, fabric folds and details on the back.
 
-## Siping Campus Reproduction Materials
-
-Source scripts and textures are in [`siping-campus/`](siping-campus/). Download the complete scene data from [Tongji-Siping-Reproducibility-Data.tar.gz](https://github.com/ChenXiangYpily1234/Tongji-Atlas/releases/download/v1.2.0/Tongji-Siping-Reproducibility-Data.tar.gz).
-
-## Jiading Campus Model
-
-Download **[`Tongji-Jiading-Campus.zip`](https://github.com/ChenXiangYpily1234/Tongji-Atlas/releases/download/v1.2.0/Tongji-Jiading-Campus.zip)** for the Jiading Blender model. Do not download **Source code (zip)** or **Source code (tar.gz)** from the bottom of the release page. GitHub generates those source archives automatically, and they do not contain this Blender model. The source scripts and base-map data are available in [`jiading-campus/`](jiading-campus/).
+</details>

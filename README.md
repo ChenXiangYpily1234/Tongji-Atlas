@@ -1,6 +1,28 @@
-# 同济山河志 · 同济大学校园三维模型
+# 同济山河志 · 四平路校区与嘉定校区
 
-**简体中文** | [English](README.en.md)　·　[最新版本](https://github.com/ChenXiangYpily1234/Tongji-Atlas/releases/latest)　·　[下载模型与解压说明](#解压与打开)
+**简体中文** · [English](README.en.md)　·　[GitHub Releases](https://github.com/ChenXiangYpily1234/Tongji-Atlas/releases)
+
+用 Blender 走过四平路的四季和嘉定的一天。四平路的 12 组画面从爱校路的春樱延伸到三好坞的冬雪。嘉定的 84 秒镜头从晨光中的校名石出发，穿过图书馆，最后停在济海的落日里。
+
+| 四平路校区 | 嘉定校区 |
+| :---: | :---: |
+| 四季声景 · 12 组画面与配乐 | 《同舟》· 从拂晓到日落 |
+| **[下载四平路模型](https://github.com/ChenXiangYpily1234/Tongji-Atlas/releases/download/v1.1.1/Tongji-Siping-Campus.7z)** | **[下载嘉定模型](https://github.com/ChenXiangYpily1234/Tongji-Atlas/releases/download/v1.2.0/Tongji-Jiading-Campus.zip)** |
+| 7z · 284.75 MiB · Blender 5.2.5 LTS | ZIP · 313.6 MiB · Blender 5.3.1 |
+| [四季画廊](#siping) · [源码与贴图](siping-campus/) | [取景路线](#jiading) · [脚本与底图](jiading-campus/) |
+
+两个压缩包各含一个可独立打开的 Blender 工程。请使用上表的模型链接。GitHub 自动生成的 Source code 压缩包只包含仓库文件。
+
+<a id="siping"></a>
+
+## 四平路校区 · 四季声景
+
+解压 7z 后打开 `同济大学四平路校区.blend`。从正门进入校园，沿途可见图书馆、教学南北楼、西南一楼、大礼堂和三好坞。
+
+在 Blender 顶栏的场景菜单中，可切换到 **09 衷和楼雁影**、**11 三好坞冰雕** 或 **12 正门蓝调**。这三个场景共用校园模型，各自带有动画和配乐。选择 **01–12 四季配乐** 可按画廊顺序播放全部曲目。网页动图静音，点击图下的「试听配乐」可单独收听。
+
+<details>
+<summary><strong>展开四季画廊 · 12 组动图与配乐</strong></summary>
 
 <table>
   <tr>
@@ -89,30 +111,10 @@
   </tr>
 </table>
 
-在 Blender 顶栏的场景菜单中，可切换到 **09 衷和楼雁影**、**11 三好坞冰雕** 或 **12 正门蓝调**。这三个场景共用校园模型，各自带有动画和配乐。选择 **01–12 四季配乐** 可按画廊顺序播放全部曲目。网页动图静音，点击图下的「试听配乐」可单独收听。
+</details>
 
-本仓库收录同济大学四平路校区与嘉定校区的可编辑 Blender 资产、制作源码和参考资料。
-
-## 校区与下载
-
-| 校区 | 模型下载 | 源码与资料 |
-| --- | --- | --- |
-| 四平路校区 | [Tongji-Siping-Campus.7z（v1.1.1 Release）](https://github.com/ChenXiangYpily1234/Tongji-Atlas/releases/download/v1.1.1/Tongji-Siping-Campus.7z) | [`siping-campus/`](siping-campus/) |
-| 嘉定校区 | **[《同舟》84 秒全校区工程 · ZIP，313.6 MiB](https://github.com/ChenXiangYpily1234/Tongji-Atlas/releases/download/v1.2.0/Tongji-Jiading-Campus.zip)** | [`jiading-campus/`](jiading-campus/) |
-
-[嘉定校区打开与播放说明](#嘉定校区模型) · [四平路校区解压与打开](#解压与打开)
-
-> **下载提示**：在 Release 页面请下载附件 **`Tongji-Jiading-Campus.zip`**。页面底部的 **Source code (zip)** 和 **Source code (tar.gz)** 是 GitHub 自动生成的仓库源码包，不是 Blender 模型，不能替代模型下载。
-
-**Tongji Atlas** · 同济大学四平路校区可编辑三维模型
-
-本项目提供同济大学四平路校区的可编辑 Blender 模型，包含四平路正门、图书馆、教学南北楼、西南一楼、大礼堂、三好坞及校园道路和植被。部分建筑细节依据照片和公开资料估算，适合校园场景展示与创作。
-
-> **雕像模型涉及风控，暂不提供。** 校园模型可独立打开，无需雕像文件。
-
-## 解压与打开
-
-从[四平路校区发布页](https://github.com/ChenXiangYpily1234/Tongji-Atlas/releases/tag/v1.1.1) 的 **Assets** 下载 `Tongji-Siping-Campus.7z`。GitHub 自动生成的 **Source code** 压缩包不包含 Blender 模型。
+<details>
+<summary><strong>解压步骤与文件校验</strong></summary>
 
 [v1.1.1 模型下载](https://github.com/ChenXiangYpily1234/Tongji-Atlas/releases/download/v1.1.1/Tongji-Siping-Campus.7z)（284.75 MiB）。校园压缩包无需密码，解压后约 1.43 GiB，建议预留至少 2 GiB 可用空间。
 
@@ -136,33 +138,20 @@
 1a1087c890502745d9346c909527c649839d7a0a3f01be4eb3d9ae7fa16a7b40  Tongji-Siping-Campus.7z
 ```
 
-校园道路和建筑轮廓参考 [© OpenStreetMap 贡献者](https://www.openstreetmap.org/copyright)，建筑外观参考[同济大学「建筑可阅读」图集](https://photo.tongji.edu.cn/zt/jzkyd.htm)。
+</details>
 
-## 建模方法与建筑细节核对
+<a id="jiading"></a>
 
-本项目以 Blender 为建模平台，使用 GPT6.3Astra 辅助建模，并参考 GitHub 上的 Blender Skill。建模分为两个阶段。首先依据校园道路和建筑轮廓确定总体布局，搭建各建筑的主体体量。随后结合航拍影像与多角度实景照片，逐栋核对建筑层数、出入口位置、背立面窗洞分布及屋顶轮廓。
-
-以西南一楼为例，模型在南北两端各设置一处出入口，中段墙面不设门洞。对于现有影像无法确认的细节，依据可见的立面比例和相邻构件的排列规律进行估算。
-
-## 如何自己制作雕像
-
-我也做了毛主席雕像。由于涉及风控，暂不提供可直接使用的雕像文件。想自己建模的话，可以试试下面的方法。
-
-1. **准备六视图。** 用 Banana 或 GPT-Image 根据同一组参考照片生成正面、背面、左侧、右侧、俯视和仰视图。保持姿势和比例一致，尤其要检查手臂的角度、衣摆的高度和底座的宽度。
-2. **生成初模。** 使用腾讯混元的多视图模型 [tencent/Hunyuan3D-2mv](https://huggingface.co/tencent/Hunyuan3D-2mv)，选择 `hunyuan3d-dit-v2-mv` 目录下的 FP16 权重 `model.fp16.safetensors`。按照官方示例，把正面、左侧和背面图分别传给 `front`、`left` 和 `back`，生成三维网格。其余三张图留作精修参考。
-3. **在 Blender 里精修。** 导入网格，切换到正交视图，对照六视图和原始照片检查轮廓。先调整人物与底座的比例，再修整手指、衣褶和背面细节。
-
-## 四平路校区复现材料
-
-源码与贴图见 [`siping-campus/`](siping-campus/)。完整场景数据下载 [Tongji-Siping-Reproducibility-Data.tar.gz](https://github.com/ChenXiangYpily1234/Tongji-Atlas/releases/download/v1.2.0/Tongji-Siping-Reproducibility-Data.tar.gz)。
-
-## 嘉定校区模型
-
-**[下载《同舟 · 从拂晓到日落》嘉定校区 Blender 工程](https://github.com/ChenXiangYpily1234/Tongji-Atlas/releases/download/v1.2.0/Tongji-Jiading-Campus.zip)**（ZIP，313.6 MiB）
+## 嘉定校区 · 同舟
 
 解压后，用 **Blender 5.3.1** 打开 `同舟·从拂晓到日落·全校区.blend`。嘉定校区建筑、图书馆内景和动画都在同一场景中，三张贴图与立体声音轨已打包。无需运行脚本。
 
 在 3D 视图中按数字小键盘 `0` 切换到主相机，按空格播放。时间线共 **2,520 帧，30 fps，84 秒**。压缩包附有镜头表、取景路线与素材署名。
+
+<details>
+<summary><strong>展开取景路线 · 15 个镜头与时间表</strong></summary>
+
+![嘉定校区](assets/jiading/camera-route.png)
 
 | 时间 | 镜头 |
 | --- | --- |
@@ -172,8 +161,49 @@
 | 52–68 秒 | 嘉定图书馆、七楼环桌、太空电梯与十四楼文榷堂 |
 | 68–84 秒 | 济海落日、三人划船与片尾 |
 
+</details>
+
+<details>
+<summary><strong>工程说明与文件校验</strong></summary>
+
 建筑细节与馆内动线依据公开资料估算。太空电梯为创作场景。部分水面、尾焰和片尾效果使用 Metal 与后期合成，直接在 Blender 中渲染的画面会有差异。压缩包不含成片视频和渲染缓存。
 
-压缩包 SHA-256 为 `f3fba3405da190dfede1431c449da49982513f01ea2108ca7d97891e3cfde1f2`。
+SHA-256
 
-[嘉定校区目录](jiading-campus/)保留基础建模脚本和底图资料，完整可编辑场景请使用上面的 Release 附件。
+```text
+f3fba3405da190dfede1431c449da49982513f01ea2108ca7d97891e3cfde1f2  Tongji-Jiading-Campus.zip
+```
+
+</details>
+
+## 建模与复现资料
+
+**四平路校区**　源码与贴图见 [`siping-campus/`](siping-campus/)。完整场景数据下载 [Tongji-Siping-Reproducibility-Data.tar.gz](https://github.com/ChenXiangYpily1234/Tongji-Atlas/releases/download/v1.2.0/Tongji-Siping-Reproducibility-Data.tar.gz)。
+
+**嘉定校区**　嘉定的[装配脚本与底图](jiading-campus/)记录了基础校园模型的生成过程。若要编辑包含图书馆内景和镜头动画的完整场景，请使用上方的嘉定 ZIP。
+
+<details>
+<summary><strong>四平路 · 建筑细节与建模方法</strong></summary>
+
+校园道路和建筑轮廓参考 [© OpenStreetMap 贡献者](https://www.openstreetmap.org/copyright)，建筑外观参考[同济大学「建筑可阅读」图集](https://photo.tongji.edu.cn/zt/jzkyd.htm)。
+
+## 建模方法与建筑细节核对
+
+本项目以 Blender 为建模平台，使用 GPT6.3Astra 辅助建模，并参考 GitHub 上的 Blender Skill。建模分为两个阶段。首先依据校园道路和建筑轮廓确定总体布局，搭建各建筑的主体体量。随后结合航拍影像与多角度实景照片，逐栋核对建筑层数、出入口位置、背立面窗洞分布及屋顶轮廓。
+
+以西南一楼为例，模型在南北两端各设置一处出入口，中段墙面不设门洞。对于现有影像无法确认的细节，依据可见的立面比例和相邻构件的排列规律进行估算。
+
+</details>
+
+<details>
+<summary><strong>四平路 · 雕像制作说明</strong></summary>
+
+> **雕像模型涉及风控，暂不提供。** 校园模型可独立打开，无需雕像文件。
+
+我也做了毛主席雕像。由于涉及风控，暂不提供可直接使用的雕像文件。想自己建模的话，可以试试下面的方法。
+
+1. **准备六视图。** 用 Banana 或 GPT-Image 根据同一组参考照片生成正面、背面、左侧、右侧、俯视和仰视图。保持姿势和比例一致，尤其要检查手臂的角度、衣摆的高度和底座的宽度。
+2. **生成初模。** 使用腾讯混元的多视图模型 [tencent/Hunyuan3D-2mv](https://huggingface.co/tencent/Hunyuan3D-2mv)，选择 `hunyuan3d-dit-v2-mv` 目录下的 FP16 权重 `model.fp16.safetensors`。按照官方示例，把正面、左侧和背面图分别传给 `front`、`left` 和 `back`，生成三维网格。其余三张图留作精修参考。
+3. **在 Blender 里精修。** 导入网格，切换到正交视图，对照六视图和原始照片检查轮廓。先调整人物与底座的比例，再修整手指、衣褶和背面细节。
+
+</details>
