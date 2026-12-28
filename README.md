@@ -98,9 +98,9 @@
 | 校区 | 模型下载 | 源码与资料 |
 | --- | --- | --- |
 | 四平路校区 | [Tongji-Siping-Campus.7z（v1.1.1 Release）](https://github.com/ChenXiangYpily1234/Tongji-Atlas/releases/download/v1.1.1/Tongji-Siping-Campus.7z) | [`siping-campus/`](siping-campus/) |
-| 嘉定校区 | **[下载 Tongji-Jiading-Campus.zip](https://github.com/ChenXiangYpily1234/Tongji-Atlas/releases/download/v1.2.0/Tongji-Jiading-Campus.zip)** | [`jiading-campus/`](jiading-campus/) |
+| 嘉定校区 | **[《同舟》84 秒全校区工程 · ZIP，313.6 MiB](https://github.com/ChenXiangYpily1234/Tongji-Atlas/releases/download/v1.2.0/Tongji-Jiading-Campus.zip)** | [`jiading-campus/`](jiading-campus/) |
 
-嘉定校区目录中的 `source/` 保存制作脚本与剧本说明，`reference/` 保存底图数据。仓库不保留成片视频、渲染分片或临时帧。
+[嘉定校区打开与播放说明](#嘉定校区模型) · [四平路校区解压与打开](#解压与打开)
 
 > **下载提示**：在 Release 页面请下载附件 **`Tongji-Jiading-Campus.zip`**。页面底部的 **Source code (zip)** 和 **Source code (tar.gz)** 是 GitHub 自动生成的仓库源码包，不是 Blender 模型，不能替代模型下载。
 
@@ -112,7 +112,7 @@
 
 ## 解压与打开
 
-从[最新发布页](https://github.com/ChenXiangYpily1234/Tongji-Atlas/releases/tag/v1.1.1) 的 **Assets** 下载 `Tongji-Siping-Campus.7z`。GitHub 自动生成的 **Source code** 压缩包不包含 Blender 模型。
+从[四平路校区发布页](https://github.com/ChenXiangYpily1234/Tongji-Atlas/releases/tag/v1.1.1) 的 **Assets** 下载 `Tongji-Siping-Campus.7z`。GitHub 自动生成的 **Source code** 压缩包不包含 Blender 模型。
 
 [v1.1.1 模型下载](https://github.com/ChenXiangYpily1234/Tongji-Atlas/releases/download/v1.1.1/Tongji-Siping-Campus.7z)（284.75 MiB）。校园压缩包无需密码，解压后约 1.43 GiB，建议预留至少 2 GiB 可用空间。
 
@@ -158,4 +158,22 @@
 
 ## 嘉定校区模型
 
-嘉定校区 Blender 模型请直接下载 **[`Tongji-Jiading-Campus.zip`](https://github.com/ChenXiangYpily1234/Tongji-Atlas/releases/download/v1.2.0/Tongji-Jiading-Campus.zip)**。请不要下载 Release 页面底部的 **Source code (zip)** 或 **Source code (tar.gz)**，它们是 GitHub 自动生成的源码包，不包含该 Blender 模型。制作源码和底图资料见 [`jiading-campus/`](jiading-campus/)。
+**[下载《同舟 · 从拂晓到日落》嘉定校区 Blender 工程](https://github.com/ChenXiangYpily1234/Tongji-Atlas/releases/download/v1.2.0/Tongji-Jiading-Campus.zip)**（ZIP，313.6 MiB）
+
+解压后，用 **Blender 5.3.1** 打开 `同舟·从拂晓到日落·全校区.blend`。嘉定校区建筑、图书馆内景和动画都在同一场景中，三张贴图与立体声音轨已打包。无需运行脚本。
+
+在 3D 视图中按数字小键盘 `0` 切换到主相机，按空格播放。时间线共 **2,520 帧，30 fps，84 秒**。压缩包附有镜头表、取景路线与素材署名。
+
+| 时间 | 镜头 |
+| --- | --- |
+| 0–19 秒 | 晨光照亮校名石，沿同心、同德、济人、济事四座楼前行 |
+| 19–35 秒 | 大草坪、樱花大道、仰望星空、校园俯瞰与济海空船 |
+| 35–52 秒 | 满天星广场、体育馆与操场 |
+| 52–68 秒 | 嘉定图书馆、七楼环桌、太空电梯与十四楼文榷堂 |
+| 68–84 秒 | 济海落日、三人划船与片尾 |
+
+建筑细节与馆内动线依据公开资料估算。太空电梯为创作场景。部分水面、尾焰和片尾效果使用 Metal 与后期合成，直接在 Blender 中渲染的画面会有差异。压缩包不含成片视频和渲染缓存。
+
+压缩包 SHA-256 为 `f3fba3405da190dfede1431c449da49982513f01ea2108ca7d97891e3cfde1f2`。
+
+[嘉定校区目录](jiading-campus/)保留基础建模脚本和底图资料，完整可编辑场景请使用上面的 Release 附件。
