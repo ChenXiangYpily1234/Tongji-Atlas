@@ -8,8 +8,8 @@
 | :---: | :---: |
 | 四季声景 · 12 组画面与配乐 | 《同舟》· 从拂晓到日落 |
 | **[下载四平路模型](https://github.com/ChenXiangYpily1234/Tongji-Atlas/releases/download/v1.1.1/Tongji-Siping-Campus.7z)** | **[下载嘉定模型](https://github.com/ChenXiangYpily1234/Tongji-Atlas/releases/download/v1.2.0/Tongji-Jiading-Campus.zip)** |
-| 7z · 284.75 MiB · Blender 5.2.5 LTS | ZIP · 313.6 MiB · Blender 5.3.1 |
-| [四季画廊](#siping) · [源码与贴图](siping-campus/) | [取景路线](#jiading) · [脚本与底图](jiading-campus/) |
+| 7z · 284.75 MiB · Blender 5.2.5 LTS | ZIP · 567.4 MiB · Blender 5.3.1 |
+| [四季画廊](#siping) · [源码与贴图](siping-campus/) | [景观画廊](#jiading) · [取景路线](#jiading-route) · [脚本与底图](jiading-campus/) |
 
 两个压缩包各含一个可独立打开的 Blender 工程。请使用上表的模型链接。GitHub 自动生成的 Source code 压缩包只包含仓库文件。
 
@@ -148,6 +148,55 @@
 
 在 3D 视图中按数字小键盘 `0` 切换到主相机，按空格播放。时间线共 **2,520 帧，30 fps，84 秒**。压缩包附有镜头表、取景路线与素材署名。
 
+在 Blender 时间轴跳到第 **160** 帧，可以看到校名石前的铺地和草坡上的三盏射灯。第 **620** 帧来到艺嘉楼西侧，沿小径可以看到高低不同的草叶和三叶草。第 **710** 帧进入樱花大道。
+
+ZIP 的 `画面/` 目录收录了 8 张 PNG 原图。第一张采用 Metal 渲染的晨光画面（3840 × 2160），其余七张由 Blender Cycles 渲染（2048 × 1152）。
+
+<table>
+  <tr>
+    <td width="50%" align="center">
+      <a href="assets/jiading/01-sunrise.webp"><img src="assets/jiading/01-sunrise.webp" width="100%" alt="晨光校石"></a><br>
+      <sub>01</sub>　<strong>晨光校石</strong>
+    </td>
+    <td width="50%" align="center">
+      <a href="assets/jiading/02-campus-stone.webp"><img src="assets/jiading/02-campus-stone.webp" width="100%" alt="校名石与三旗"></a><br>
+      <sub>02</sub>　<strong>校名石与三旗</strong>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center">
+      <a href="assets/jiading/03-great-lawn.webp"><img src="assets/jiading/03-great-lawn.webp" width="100%" alt="艺嘉楼西侧大草坪"></a><br>
+      <sub>03</sub>　<strong>艺嘉楼西侧大草坪</strong>
+    </td>
+    <td width="50%" align="center">
+      <a href="assets/jiading/04-lakeside-trees.webp"><img src="assets/jiading/04-lakeside-trees.webp" width="100%" alt="湖畔树冠"></a><br>
+      <sub>04</sub>　<strong>湖畔树冠</strong>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center">
+      <a href="assets/jiading/05-yijia-hall.webp"><img src="assets/jiading/05-yijia-hall.webp" width="100%" alt="小径与艺嘉楼"></a><br>
+      <sub>05</sub>　<strong>小径与艺嘉楼</strong>
+    </td>
+    <td width="50%" align="center">
+      <a href="assets/jiading/06-clover.webp"><img src="assets/jiading/06-clover.webp" width="100%" alt="三叶草近景"></a><br>
+      <sub>06</sub>　<strong>三叶草近景</strong>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center">
+      <a href="assets/jiading/07-cherry-avenue.webp"><img src="assets/jiading/07-cherry-avenue.webp" width="100%" alt="樱花大道"></a><br>
+      <sub>07</sub>　<strong>樱花大道</strong>
+    </td>
+    <td width="50%" align="center">
+      <a href="assets/jiading/08-grass.webp"><img src="assets/jiading/08-grass.webp" width="100%" alt="草尖视角"></a><br>
+      <sub>08</sub>　<strong>草尖视角</strong>
+    </td>
+  </tr>
+</table>
+
+<a id="jiading-route"></a>
+
 <details>
 <summary><strong>展开取景路线 · 15 个镜头与时间表</strong></summary>
 
@@ -171,7 +220,7 @@
 SHA-256
 
 ```text
-f3fba3405da190dfede1431c449da49982513f01ea2108ca7d97891e3cfde1f2  Tongji-Jiading-Campus.zip
+8f237d99cebcaf0546af11ec315f9a91fb36601e44564007739416a15ee7971d  Tongji-Jiading-Campus.zip
 ```
 
 </details>

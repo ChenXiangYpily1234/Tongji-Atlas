@@ -8,8 +8,8 @@ Explore a year at Siping, from spring blossoms on Aixiao Road to winter snow at 
 | :---: | :---: |
 | Four seasons · 12 views and scores | In the Same Boat · From Dawn to Sunset |
 | **[Download Siping](https://github.com/ChenXiangYpily1234/Tongji-Atlas/releases/download/v1.1.1/Tongji-Siping-Campus.7z)** | **[Download Jiading](https://github.com/ChenXiangYpily1234/Tongji-Atlas/releases/download/v1.2.0/Tongji-Jiading-Campus.zip)** |
-| 7z · 284.75 MiB · Blender 5.2.5 LTS | ZIP · 313.6 MiB · Blender 5.3.1 |
-| [Seasonal gallery](#siping) · [Source and textures](siping-campus/) | [Camera route](#jiading) · [Scripts and map](jiading-campus/) |
+| 7z · 284.75 MiB · Blender 5.2.5 LTS | ZIP · 567.4 MiB · Blender 5.3.1 |
+| [Seasonal gallery](#siping) · [Source and textures](siping-campus/) | [Gallery](#jiading) · [Camera route](#jiading-route) · [Scripts and map](jiading-campus/) |
 
 Each model archive contains a standalone Blender project. Use the download links above. GitHub’s automatic Source code archives contain only the repository files.
 
@@ -148,6 +148,55 @@ Extract the ZIP and open `同舟·从拂晓到日落·全校区.blend` in Blende
 
 Press Numpad 0 in the 3D viewport to toggle the camera view. Press Space to play the 2,520-frame sequence at 30 fps. The archive includes a shot list, route map and credits.
 
+Jump to frame **160** for the campus stone and the three spotlights on the grassy mound. Frame **620** shows the west lawn at Yijia Hall, with clover and grass of varying heights along the path. At frame **710**, the camera enters the cherry blossom avenue.
+
+The ZIP includes eight full-resolution PNGs in `画面/`. The sunrise view was rendered in Metal at 3840 × 2160. The other seven were rendered in Blender Cycles at 2048 × 1152.
+
+<table>
+  <tr>
+    <td width="50%" align="center">
+      <a href="assets/jiading/01-sunrise.webp"><img src="assets/jiading/01-sunrise.webp" width="100%" alt="First light on the campus stone"></a><br>
+      <sub>01</sub>　<strong>First light on the campus stone</strong>
+    </td>
+    <td width="50%" align="center">
+      <a href="assets/jiading/02-campus-stone.webp"><img src="assets/jiading/02-campus-stone.webp" width="100%" alt="Campus stone and flags"></a><br>
+      <sub>02</sub>　<strong>Campus stone and flags</strong>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center">
+      <a href="assets/jiading/03-great-lawn.webp"><img src="assets/jiading/03-great-lawn.webp" width="100%" alt="West lawn at Yijia Hall"></a><br>
+      <sub>03</sub>　<strong>West lawn at Yijia Hall</strong>
+    </td>
+    <td width="50%" align="center">
+      <a href="assets/jiading/04-lakeside-trees.webp"><img src="assets/jiading/04-lakeside-trees.webp" width="100%" alt="Lakeside trees"></a><br>
+      <sub>04</sub>　<strong>Lakeside trees</strong>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center">
+      <a href="assets/jiading/05-yijia-hall.webp"><img src="assets/jiading/05-yijia-hall.webp" width="100%" alt="Path to Yijia Hall"></a><br>
+      <sub>05</sub>　<strong>Path to Yijia Hall</strong>
+    </td>
+    <td width="50%" align="center">
+      <a href="assets/jiading/06-clover.webp"><img src="assets/jiading/06-clover.webp" width="100%" alt="Clover in the grass"></a><br>
+      <sub>06</sub>　<strong>Clover in the grass</strong>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center">
+      <a href="assets/jiading/07-cherry-avenue.webp"><img src="assets/jiading/07-cherry-avenue.webp" width="100%" alt="Cherry blossom avenue"></a><br>
+      <sub>07</sub>　<strong>Cherry blossom avenue</strong>
+    </td>
+    <td width="50%" align="center">
+      <a href="assets/jiading/08-grass.webp"><img src="assets/jiading/08-grass.webp" width="100%" alt="From grass level"></a><br>
+      <sub>08</sub>　<strong>From grass level</strong>
+    </td>
+  </tr>
+</table>
+
+<a id="jiading-route"></a>
+
 <details>
 <summary><strong>Explore the camera route · 15 stops and a timeline</strong></summary>
 
@@ -171,7 +220,7 @@ Building details and interior routes are estimates based on public references. T
 SHA-256
 
 ```text
-f3fba3405da190dfede1431c449da49982513f01ea2108ca7d97891e3cfde1f2  Tongji-Jiading-Campus.zip
+8f237d99cebcaf0546af11ec315f9a91fb36601e44564007739416a15ee7971d  Tongji-Jiading-Campus.zip
 ```
 
 </details>

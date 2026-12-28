@@ -1,10 +1,14 @@
 # 同济大学嘉定校区
 
-**[下载《同舟 · 从拂晓到日落》嘉定校区 Blender 工程](https://github.com/ChenXiangYpily1234/Tongji-Atlas/releases/download/v1.2.0/Tongji-Jiading-Campus.zip)**（ZIP，313.6 MiB）
+**[下载《同舟 · 从拂晓到日落》嘉定校区 Blender 工程](https://github.com/ChenXiangYpily1234/Tongji-Atlas/releases/download/v1.2.0/Tongji-Jiading-Campus.zip)**（ZIP，567.4 MiB）
 
 解压后，用 **Blender 5.3.1** 打开 `同舟·从拂晓到日落·全校区.blend`。嘉定校区建筑、图书馆内景和动画都在同一场景中，三张贴图与立体声音轨已打包。无需运行脚本。
 
 在 3D 视图中按数字小键盘 `0` 切换到主相机，按空格播放。时间线共 **2,520 帧，30 fps，84 秒**。压缩包附有镜头表、取景路线与素材署名。
+
+**[浏览 8 张嘉定校区渲染图](../README.md#jiading)** · PNG 原图随工程收录在 `画面/` 目录中。
+
+在 Blender 时间轴跳到第 **160** 帧，可以看到校名石前的铺地和草坡上的三盏射灯。第 **620** 帧来到艺嘉楼西侧，沿小径可以看到高低不同的草叶和三叶草。第 **710** 帧进入樱花大道。
 
 | 时间 | 镜头 |
 | --- | --- |
@@ -16,7 +20,7 @@
 
 建筑细节与馆内动线依据公开资料估算。太空电梯为创作场景。部分水面、尾焰和片尾效果使用 Metal 与后期合成，直接在 Blender 中渲染的画面会有差异。压缩包不含成片视频和渲染缓存。
 
-压缩包 SHA-256 为 `f3fba3405da190dfede1431c449da49982513f01ea2108ca7d97891e3cfde1f2`。
+压缩包 SHA-256 为 `8f237d99cebcaf0546af11ec315f9a91fb36601e44564007739416a15ee7971d`。
 
 ## 基础建模资料
 
